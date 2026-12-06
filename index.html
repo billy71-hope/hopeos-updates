@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'">
+<meta name="referrer" content="no-referrer">
+<title>HopeOS — dépôt de mises à jour</title>
+<style>
+:root{--color-bg:#05080F;--color-surface:#0B1220;--color-line:rgba(148,163,184,.16);--color-accent:#22D3EE;
+--color-text:#E2E8F0;--color-muted:#94A3B8;--space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-6:1.5rem;
+--space-8:2rem;--space-12:3rem;--radius-2:.75rem;--font-ui:Inter,system-ui,sans-serif;
+--font-mono:"JetBrains Mono",ui-monospace,monospace;--shadow-1:0 1px 2px rgba(0,0,0,.35)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-bg);color:var(--color-text);font:1rem/1.6 var(--font-ui)}
+main{max-width:52rem;margin:0 auto;padding:var(--space-12) var(--space-6)}
+.brand{font-family:var(--font-mono);letter-spacing:.3em;color:var(--color-accent);font-size:.8125rem;font-weight:700}
+h1{font-size:clamp(1.75rem,4vw,2.5rem);line-height:1.2;margin:var(--space-2) 0 var(--space-4)}
+h2{font-size:1.125rem;margin:var(--space-8) 0 var(--space-3)}
+p{color:var(--color-muted);margin:0 0 var(--space-4)}
+pre{background:var(--color-surface);border:1px solid var(--color-line);border-radius:var(--radius-2);
+padding:var(--space-4);overflow-x:auto;font:.8125rem/1.6 var(--font-mono);box-shadow:var(--shadow-1)}
+code{font-family:var(--font-mono);color:var(--color-accent)}
+.grid{display:grid;gap:var(--space-3);grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.card{background:var(--color-surface);border:1px solid var(--color-line);border-radius:var(--radius-2);padding:var(--space-4)}
+.card b{display:block;font-family:var(--font-mono);font-size:.875rem;color:var(--color-text)}
+.card span{font-size:.875rem;color:var(--color-muted)}
+a{color:var(--color-accent);text-underline-offset:3px;transition:color 200ms ease}
+a:hover{color:var(--color-text)}
+a:focus-visible{outline:2px solid var(--color-accent);outline-offset:2px}
+footer{margin-top:var(--space-12);font-size:.8125rem;color:var(--color-muted)}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">HOPEOS 2.0 · NOVA</div>
+  <h1>Dépôt de mises à jour</h1>
+  <p>Paquets officiels de HopeOS, distribués via APT et signés. Sur HopeOS, ce dépôt est déjà configuré : lancez simplement <code>sudo hope update</code>.</p>
+
+  <h2>Paquets</h2>
+  <div class="grid">
+    <div class="card"><b>hopeos-radar</b><span>Radar, Sentinelle, Wi-Fi, Web, Trafic</span></div>
+    <div class="card"><b>hopeos-console</b><span>Console hope, durcissement, missions</span></div>
+    <div class="card"><b>hopeos-hopeai</b><span>Assistant HopeAI</span></div>
+    <div class="card"><b>hopeos-identite</b><span>Identité visuelle et accueil</span></div>
+  </div>
+
+  <h2>Clé de signature</h2>
+  <p>Empreinte à vérifier avant tout import :</p>
+  <pre>D9F6 7454 5EE7 8C28 298E  161B 6D85 B2BB A5AC 95D6</pre>
+  <p><a href="hopeos-archive-keyring.asc">Clé publique (format ASCII)</a> · <a href="hopeos-archive-keyring.gpg">clé publique (binaire)</a></p>
+
+  <h2>Configuration manuelle</h2>
+  <pre>deb [signed-by=/usr/share/keyrings/hopeos-archive-keyring.gpg] https://billy71-hope.github.io/hopeos-updates stable main</pre>
+
+  <footer>Outils réservés aux tests d'intrusion autorisés, à la défense et à l'administration de réseaux.</footer>
+</main>
+</body>
+</html>
