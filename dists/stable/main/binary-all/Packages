@@ -1,0 +1,85 @@
+Package: hopeos-console
+Architecture: all
+Version: 2.0.0
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 304
+Depends: python3 (>= 3.11), sudo, zenity
+Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all
+Filename: pool/main/hopeos-console_2.0.0_all.deb
+Size: 162676
+MD5sum: 246e2e6a66d98b3f7c6ace0e10d19373
+SHA1: 858750b983bd3bafa520f3e7652b56fd30a4d7ba
+SHA256: 37ce46d48d6f55b89bd0f1e140f03c273e85e116d8b01e99e021c1835170a5f3
+SHA512: 93fdf6737837e596cb1d9e3e5b26223b5d9f88dbcb2dbddb550aece6da4e1c087f998eec3d86f22154e9ce3b3ff8d73c1e4a8629f933af43fb41b6c29b1f3afa
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Console « hope » et sécurité du poste HopeOS
+ Commande hope (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
+ durcissement (hopeos-harden), bouton panique, anonymat, rotation d'identité,
+ surveillance antivirus et USB, checklists de pentest.
+
+Package: hopeos-hopeai
+Architecture: all
+Version: 2.0.0
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 64
+Depends: python3 (>= 3.11), python3-venv, python3-gi, gir1.2-gtk-4.0, zenity
+Recommends: nodejs, xfce4-terminal
+Filename: pool/main/hopeos-hopeai_2.0.0_all.deb
+Size: 21560
+MD5sum: dba0cc4129fc013ed072e75d7d2cacad
+SHA1: 38e1826d743e5c62c1bd9c2a04daada4281657c4
+SHA256: f8f01f9eedd2dc62564b70f96a07aeec2e1addfbb2291a3f34ef4c1a50c9ec29
+SHA512: b3fb5bf50f1f3f6659b3370057473dc85ee900a3d430d075684ce322a52d1a45f2c09ebb960afe913920b122b105f90ae1a20512e95004ebf6cf66ecd587c7b0
+Homepage: https://github.com/billy71-hope/hopeos
+Description: HopeAI : assistant vocal et texte de HopeOS (propulsé par Claude)
+ Assistant intégré à HopeOS : conversation vocale (mot d'activation « Hope »),
+ outils du poste en lecture seule, commandes soumises à confirmation.
+ Connexion à un abonnement Claude via Claude Code (hopeai --login).
+
+Package: hopeos-identite
+Architecture: all
+Version: 2.0.1
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 65
+Depends: librsvg2-bin
+Recommends: plymouth, fastfetch, lightdm-gtk-greeter
+Filename: pool/main/hopeos-identite_2.0.1_all.deb
+Size: 23972
+MD5sum: 9bb88e0d8401dcb4972b158723027845
+SHA1: 174f0da7b9e9ee3b3915d13394cc0820ebb90cc9
+SHA256: 2991f79ee9c7e2a53c207b222f45dc82f57486877ba55104b09203c3b7b6df81
+SHA512: 31625a333937fda6b55bcd8a4bb0e225fb035f202501fdd0186e73f6604d6026a99ecb1422934709d351f672c5b81459cd38d6323b99d4c4823bf17bb5264a9e
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
+Package: hopeos-radar
+Architecture: all
+Version: 2.0.0
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 294
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, nmap, arp-scan, ieee-data, tshark, iw, network-manager
+Recommends: wireshark
+Filename: pool/main/hopeos-radar_2.0.0_all.deb
+Size: 74016
+MD5sum: 37f5ef007977f13389bc142aea8d0c4b
+SHA1: 8ee29664834747acf493b7e75e0deedac4f204ba
+SHA256: ad1c1e87fb881bc26e70263db4ce0fa65b81ddfa26422941d377ac9559078555
+SHA512: b28da2798a44d21a72272dea64f3c2899861df6c19539edf4059322db13a1fad44f395f30389b99cb8af52a29505b64f39959d8aeb85c26d44471ab8e93c4563
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Outils réseau HopeOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
+ Cartographie et audit de vulnérabilités du réseau connecté (Radar),
+ surveillance défensive continue (Sentinelle), audit Wi-Fi passif,
+ audit web non destructif et analyseur de paquets (moteur Wireshark).
+ Utilisation réservée aux systèmes administrés ou sous autorisation écrite.
+
