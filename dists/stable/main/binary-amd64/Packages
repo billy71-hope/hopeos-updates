@@ -42,6 +42,28 @@ Description: Applications graphiques HopeOS : Missions, Bouclier, Anonymat, Coff
  coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
  Les actions système passent par pkexec et une liste fermée d'actions.
 
+Package: hopeos-applications
+Architecture: all
+Version: 1.2.0
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 109
+Depends: hopeos-console (>= 2.2.0), hopeos-radar (>= 2.2.0), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec, zenity
+Recommends: xfce4-terminal, xfce4-screenshooter, mat2, gocryptfs
+Filename: pool/main/hopeos-applications_1.2.0_all.deb
+Size: 27952
+MD5sum: 7e7c7b0a3d5cebc59e31c9d0d16ca356
+SHA1: 2dd7ebec41a16440d01d0ef22a21c24a38791b43
+SHA256: 5b6c549455ebb56e7230efa07a91ebda10fc3da6ffcf7a6626098cd2e6a046a4
+SHA512: 08dca6977cd18e1c529c9b65d0612becfc0cfc8d567ee4667c2be72cae6bfc4e081763074d0e035e34c061f9ff5e1ba5eea7c4b648e0a164855e9f4604add591
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Applications graphiques HopeOS : Missions, Bouclier, Anonymat, Coffres, Centre
+ Interfaces graphiques de la console hope : missions de pentest (périmètre,
+ notes, preuves, identifiants, checklists), sécurité du poste, anonymat,
+ coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
+ Les actions système passent par pkexec et une liste fermée d'actions.
+
 Package: hopeos-console
 Architecture: all
 Version: 2.0.0
@@ -99,6 +121,27 @@ MD5sum: d1ed147179216a1a733c17ab7b87f3d1
 SHA1: 66da398bebbe9c106dd901d31c0f3808aaf0b1ed
 SHA256: a98402a3c6e187e410403eac2358fb0d10495428feca2163edad26b0ac7c3bf8
 SHA512: 2d2fa0f6cd0ab652fb3e835012d6eee8042d66c2b788f8f88f6496f2b6a365e9c2e48f0a333d104315d91dddcbf10f0e9e339630e30902a1191b229a72b79967
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Console « hope » et sécurité du poste HopeOS
+ Commande hope (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
+ durcissement (hopeos-harden), bouton panique, anonymat, rotation d'identité,
+ surveillance antivirus et USB, checklists de pentest.
+
+Package: hopeos-console
+Architecture: all
+Version: 2.2.1
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 324
+Depends: python3 (>= 3.11), sudo, zenity
+Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all, network-manager, wireguard-tools, network-manager-openvpn
+Filename: pool/main/hopeos-console_2.2.1_all.deb
+Size: 168904
+MD5sum: 03a4d51910a312a987027a2a70bd3922
+SHA1: 4884170db242f5b34ee262d549870436898d4d1a
+SHA256: 04a45f5fc5e9da875447b8e2ef9eb92a63587dd3600a9148ab9a644554851f7f
+SHA512: 68863f8bfb333cf5f16003491df54df5e3b70050e826d45b80673a845092a3263075f545f78588d0e802a70cbde90ff7de6a13bd2e787776831b91e1075e03d4
 Homepage: https://github.com/billy71-hope/hopeos
 Description: Console « hope » et sécurité du poste HopeOS
  Commande hope (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
@@ -210,6 +253,27 @@ Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
  fonds d'écran, assistant de premier démarrage, raccourcis, applications web
  et rebranding automatique après chaque mise à jour.
 
+Package: hopeos-identite
+Architecture: all
+Version: 2.1.0
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 408
+Depends: librsvg2-bin, python3-gi, gir1.2-gtk-3.0, python3-gi-cairo
+Recommends: plymouth, fastfetch, lightdm-gtk-greeter, fonts-ibm-plex, rofi, xfce4-docklike-plugin, xfce4-genmon-plugin, xfce4-pulseaudio-plugin, xfce4-power-manager-plugins, conky-all
+Filename: pool/main/hopeos-identite_2.1.0_all.deb
+Size: 75960
+MD5sum: aa504f96e4696722786b02fef5305642
+SHA1: 1674b6607e5a3bd4abcb5e7b78e880171b045816
+SHA256: 85e5e30c2abc43b2dcd02663e2c8cfd5690114ae9f0c9297afaec2762a42f1b1
+SHA512: 72e514a381ccda4bb8c57e8b6fa8dbc6109e1cf55a7c77c6b555ee4019625a2ca5cd4dd6de9b26ee46498a5a567067bf7b1b62e62db79517aa96328026c0a511
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
 Package: hopeos-radar
 Architecture: all
 Version: 2.0.0
@@ -247,6 +311,28 @@ MD5sum: feb62c747b47443dc8d7b694fa463fd8
 SHA1: d29f3a5398b2f43f94cc66f587264ca38dd18b6e
 SHA256: b2c841b4f5d6b8ff628443042e31b18770bfd3f1789a39b37c140f945da020e2
 SHA512: 30c2ca9c9e77fa12e6b17f153ff2c0355724563f258e6259f13aee81e94322c71e970645c006f8e634491fcc7b4a6c12e7de6dc6a59a947969edefd9a415100e
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Outils réseau HopeOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
+ Cartographie et audit de vulnérabilités du réseau connecté (Radar),
+ surveillance défensive continue (Sentinelle), audit Wi-Fi passif,
+ audit web non destructif et analyseur de paquets (moteur Wireshark).
+ Utilisation réservée aux systèmes administrés ou sous autorisation écrite.
+
+Package: hopeos-radar
+Architecture: all
+Version: 2.2.0
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 331
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, nmap, arp-scan, ieee-data, tshark, iw, network-manager, hydra, nikto, gobuster, nuclei, sqlmap, wpscan, netexec, onesixtyone, john, hashcat, seclists, wordlists, metasploit-framework
+Recommends: wireshark
+Filename: pool/main/hopeos-radar_2.2.0_all.deb
+Size: 82284
+MD5sum: 11f431f09e2f5e36fcd80dd243406d2a
+SHA1: f2e87a4d393fe80653dfd28fd7975892085390cc
+SHA256: b0991e238ff4ac2679a995f4cf4adfe3961a685f27a201b4f50582ae73aad834
+SHA512: b6dbef2aec47048e61e5293f0c23542705d2f9dea74341751c7c55efb4931da3b023092f52f5799d0544433bf4fc3b1a4ec1440a9c156de9e492374cab190159
 Homepage: https://github.com/billy71-hope/hopeos
 Description: Outils réseau HopeOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
  Cartographie et audit de vulnérabilités du réseau connecté (Radar),
