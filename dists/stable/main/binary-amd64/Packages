@@ -1,3 +1,25 @@
+Package: hopeos-applications
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 94
+Depends: hopeos-console (>= 2.1.0), hopeos-radar (>= 2.1.1), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec, zenity
+Recommends: xfce4-terminal, xfce4-screenshooter, mat2, gocryptfs
+Filename: pool/main/hopeos-applications_1.0.0_all.deb
+Size: 25128
+MD5sum: b33fd594c98aa83df920ae7eab54dcc8
+SHA1: a224271177998509fa89460210f994577cd09caa
+SHA256: 3541a9d4ccd54bd2e81f4a49a47ee1387b5499015eea43908f03b99e89c31e2d
+SHA512: ecd90f6ec38ff89eafe509fcb96b6f9455fbe83d12bdb71c30c12d9a3033b7aa59e0dea5d98cfbc920689ae5ee4f368c04f4045606dbd7d30d862aab8e531763
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Applications graphiques HopeOS : Missions, Bouclier, Anonymat, Coffres, Centre
+ Interfaces graphiques de la console hope : missions de pentest (périmètre,
+ notes, preuves, identifiants, checklists), sécurité du poste, anonymat,
+ coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
+ Les actions système passent par pkexec et une liste fermée d'actions.
+
 Package: hopeos-console
 Architecture: all
 Version: 2.0.0
@@ -13,6 +35,27 @@ MD5sum: 246e2e6a66d98b3f7c6ace0e10d19373
 SHA1: 858750b983bd3bafa520f3e7652b56fd30a4d7ba
 SHA256: 37ce46d48d6f55b89bd0f1e140f03c273e85e116d8b01e99e021c1835170a5f3
 SHA512: 93fdf6737837e596cb1d9e3e5b26223b5d9f88dbcb2dbddb550aece6da4e1c087f998eec3d86f22154e9ce3b3ff8d73c1e4a8629f933af43fb41b6c29b1f3afa
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Console « hope » et sécurité du poste HopeOS
+ Commande hope (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
+ durcissement (hopeos-harden), bouton panique, anonymat, rotation d'identité,
+ surveillance antivirus et USB, checklists de pentest.
+
+Package: hopeos-console
+Architecture: all
+Version: 2.1.0
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 304
+Depends: python3 (>= 3.11), sudo, zenity
+Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all
+Filename: pool/main/hopeos-console_2.1.0_all.deb
+Size: 163216
+MD5sum: 9aa505b1a18a33dfe55732b78d3f8c7d
+SHA1: 9f4bc93f9e30107ea8411e1a5e0811d0121f03d3
+SHA256: 2c3282e3fb71632df9aac630ec2170635a4785a774626a4a31370f9d83ef26ac
+SHA512: fbd6872903faf31c2e2464406334d326791c5f63c3c85d4434a39fc48be30d51cd706552077ec9cfe1e1bf5cac44ef003d768d8647cae73b53002eb9b8f25b50
 Homepage: https://github.com/billy71-hope/hopeos
 Description: Console « hope » et sécurité du poste HopeOS
  Commande hope (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
@@ -61,6 +104,27 @@ Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
  fonds d'écran, assistant de premier démarrage, raccourcis, applications web
  et rebranding automatique après chaque mise à jour.
 
+Package: hopeos-identite
+Architecture: all
+Version: 2.0.3
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 119
+Depends: librsvg2-bin
+Recommends: plymouth, fastfetch, lightdm-gtk-greeter
+Filename: pool/main/hopeos-identite_2.0.3_all.deb
+Size: 38248
+MD5sum: d3275198097136d6b9b29841f31fed19
+SHA1: 82b77b727c0ba4fe6242ee907acf44f6888c24d3
+SHA256: b09f0d64dbb900c7d4e30e61461974ecb588d38efa2c6b6e5778610fd3f8fa65
+SHA512: 1bc0e8c9bf9b84cd519d89378516da60e135520013248ee01922a5f173f35fdd0a00fc1086f6e37bfac3b042cb35a4aa6ed8a10a85631908261cf9eebdadc120
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
 Package: hopeos-radar
 Architecture: all
 Version: 2.0.0
@@ -76,6 +140,28 @@ MD5sum: 37f5ef007977f13389bc142aea8d0c4b
 SHA1: 8ee29664834747acf493b7e75e0deedac4f204ba
 SHA256: ad1c1e87fb881bc26e70263db4ce0fa65b81ddfa26422941d377ac9559078555
 SHA512: b28da2798a44d21a72272dea64f3c2899861df6c19539edf4059322db13a1fad44f395f30389b99cb8af52a29505b64f39959d8aeb85c26d44471ab8e93c4563
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Outils réseau HopeOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
+ Cartographie et audit de vulnérabilités du réseau connecté (Radar),
+ surveillance défensive continue (Sentinelle), audit Wi-Fi passif,
+ audit web non destructif et analyseur de paquets (moteur Wireshark).
+ Utilisation réservée aux systèmes administrés ou sous autorisation écrite.
+
+Package: hopeos-radar
+Architecture: all
+Version: 2.1.1
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 329
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, nmap, arp-scan, ieee-data, tshark, iw, network-manager, hydra, nikto, gobuster, nuclei, sqlmap, wpscan, netexec, onesixtyone, john, hashcat, seclists, wordlists, metasploit-framework
+Recommends: wireshark
+Filename: pool/main/hopeos-radar_2.1.1_all.deb
+Size: 81596
+MD5sum: feb62c747b47443dc8d7b694fa463fd8
+SHA1: d29f3a5398b2f43f94cc66f587264ca38dd18b6e
+SHA256: b2c841b4f5d6b8ff628443042e31b18770bfd3f1789a39b37c140f945da020e2
+SHA512: 30c2ca9c9e77fa12e6b17f153ff2c0355724563f258e6259f13aee81e94322c71e970645c006f8e634491fcc7b4a6c12e7de6dc6a59a947969edefd9a415100e
 Homepage: https://github.com/billy71-hope/hopeos
 Description: Outils réseau HopeOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
  Cartographie et audit de vulnérabilités du réseau connecté (Radar),

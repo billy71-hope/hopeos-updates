@@ -1,7 +1,7 @@
 # Dépôt de mises à jour HopeOS
 
 Dépôt APT **signé** qui distribue les paquets `hopeos-*` de HopeOS 2.0 « Nova ».
-Ce dépôt ne contient **que des paquets compilés** : le code source est conservé dans un dépôt privé.
+Ce dépôt ne contient **que des paquets compilés** ; le code source est public : <https://github.com/billy71-hope/hopeos>.
 
 ## Paquets
 
@@ -10,7 +10,8 @@ Ce dépôt ne contient **que des paquets compilés** : le code source est conser
 | `hopeos-radar` | Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic |
 | `hopeos-console` | Console `hope`, durcissement, panique, anonymat, missions |
 | `hopeos-hopeai` | Assistant HopeAI |
-| `hopeos-identite` | Identité visuelle, accueil, configuration de ce dépôt |
+| `hopeos-applications` | Applications graphiques : Centre de contrôle, Missions, Bouclier, Anonymat, Coffres |
+| `hopeos-identite` | Identité visuelle, accueil, guide d'utilisation, configuration de ce dépôt |
 
 ## Utilisation
 
