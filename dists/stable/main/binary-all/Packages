@@ -125,6 +125,27 @@ Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
  fonds d'écran, assistant de premier démarrage, raccourcis, applications web
  et rebranding automatique après chaque mise à jour.
 
+Package: hopeos-identite
+Architecture: all
+Version: 2.0.4
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 131
+Depends: librsvg2-bin
+Recommends: plymouth, fastfetch, lightdm-gtk-greeter
+Filename: pool/main/hopeos-identite_2.0.4_all.deb
+Size: 40568
+MD5sum: c62e0e436c1a9ed2e3065ff99d2052c0
+SHA1: 34f54eaf59621c50091e0960c1aa3e850af17a67
+SHA256: 785acab360880238e2fbeb57e1e35ab72fbcfe4852316551f342c863d8db8133
+SHA512: 4e562cef2a12c220768996f536da3820b260d77a2d1b933060c28d8d7a15735fabe1a19720ca19f644946b08a19cc7487df61bdad314c15695131102afb984a3
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
 Package: hopeos-radar
 Architecture: all
 Version: 2.0.0
