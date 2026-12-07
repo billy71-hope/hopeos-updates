@@ -20,6 +20,28 @@ Description: Applications graphiques HopeOS : Missions, Bouclier, Anonymat, Coff
  coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
  Les actions système passent par pkexec et une liste fermée d'actions.
 
+Package: hopeos-applications
+Architecture: all
+Version: 1.1.0
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 103
+Depends: hopeos-console (>= 2.2.0), hopeos-radar (>= 2.1.1), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec, zenity
+Recommends: xfce4-terminal, xfce4-screenshooter, mat2, gocryptfs
+Filename: pool/main/hopeos-applications_1.1.0_all.deb
+Size: 26876
+MD5sum: b849506d4bbd848433db0ec4c6aaca89
+SHA1: acc2613a4159389399c03edd211685115718964d
+SHA256: feff03487916dbac2531ade87c81b43cbe492ae51635cef3537cb3f4665516e0
+SHA512: 8cf1cbbe554c1d858e993667c4cd05bb5a17563376e7cdf30fe82dbc3e8894a807b89e2e1b81316fb7f142d00bb01e6030673ca91cc0249e08a0ee0a5f015d79
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Applications graphiques HopeOS : Missions, Bouclier, Anonymat, Coffres, Centre
+ Interfaces graphiques de la console hope : missions de pentest (périmètre,
+ notes, preuves, identifiants, checklists), sécurité du poste, anonymat,
+ coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
+ Les actions système passent par pkexec et une liste fermée d'actions.
+
 Package: hopeos-console
 Architecture: all
 Version: 2.0.0
@@ -56,6 +78,27 @@ MD5sum: 9aa505b1a18a33dfe55732b78d3f8c7d
 SHA1: 9f4bc93f9e30107ea8411e1a5e0811d0121f03d3
 SHA256: 2c3282e3fb71632df9aac630ec2170635a4785a774626a4a31370f9d83ef26ac
 SHA512: fbd6872903faf31c2e2464406334d326791c5f63c3c85d4434a39fc48be30d51cd706552077ec9cfe1e1bf5cac44ef003d768d8647cae73b53002eb9b8f25b50
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Console « hope » et sécurité du poste HopeOS
+ Commande hope (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
+ durcissement (hopeos-harden), bouton panique, anonymat, rotation d'identité,
+ surveillance antivirus et USB, checklists de pentest.
+
+Package: hopeos-console
+Architecture: all
+Version: 2.2.0
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 323
+Depends: python3 (>= 3.11), sudo, zenity
+Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all, network-manager, wireguard-tools, network-manager-openvpn
+Filename: pool/main/hopeos-console_2.2.0_all.deb
+Size: 168936
+MD5sum: d1ed147179216a1a733c17ab7b87f3d1
+SHA1: 66da398bebbe9c106dd901d31c0f3808aaf0b1ed
+SHA256: a98402a3c6e187e410403eac2358fb0d10495428feca2163edad26b0ac7c3bf8
+SHA512: 2d2fa0f6cd0ab652fb3e835012d6eee8042d66c2b788f8f88f6496f2b6a365e9c2e48f0a333d104315d91dddcbf10f0e9e339630e30902a1191b229a72b79967
 Homepage: https://github.com/billy71-hope/hopeos
 Description: Console « hope » et sécurité du poste HopeOS
  Commande hope (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
@@ -140,6 +183,27 @@ MD5sum: c62e0e436c1a9ed2e3065ff99d2052c0
 SHA1: 34f54eaf59621c50091e0960c1aa3e850af17a67
 SHA256: 785acab360880238e2fbeb57e1e35ab72fbcfe4852316551f342c863d8db8133
 SHA512: 4e562cef2a12c220768996f536da3820b260d77a2d1b933060c28d8d7a15735fabe1a19720ca19f644946b08a19cc7487df61bdad314c15695131102afb984a3
+Homepage: https://github.com/billy71-hope/hopeos
+Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
+Package: hopeos-identite
+Architecture: all
+Version: 2.0.5
+Priority: optional
+Section: admin
+Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 162
+Depends: librsvg2-bin
+Recommends: plymouth, fastfetch, lightdm-gtk-greeter
+Filename: pool/main/hopeos-identite_2.0.5_all.deb
+Size: 46200
+MD5sum: 0d028ed2ee9c82303698a5031e1afdc2
+SHA1: e1f7796cf3d3736aaa11d2c0ca7796d4353c34aa
+SHA256: d35b392a072d3ade7c688d29efdb1136ece67eb7914033f040f60a199a16c9b1
+SHA512: 8381d8bfdaad61ae7345fc58c38ea02d815115519e7b3cd3fba1485b897601187cfe1670cdd4499bef92c625c7770198ce1afeb0400c0206a6438999203b862b
 Homepage: https://github.com/billy71-hope/hopeos
 Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
  Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
