@@ -1,340 +1,105 @@
-Package: hopeos-applications
-Architecture: all
-Version: 1.0.0
-Priority: optional
-Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 94
-Depends: hopeos-console (>= 2.1.0), hopeos-radar (>= 2.1.1), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec, zenity
-Recommends: xfce4-terminal, xfce4-screenshooter, mat2, gocryptfs
-Filename: pool/main/hopeos-applications_1.0.0_all.deb
-Size: 25128
-MD5sum: b33fd594c98aa83df920ae7eab54dcc8
-SHA1: a224271177998509fa89460210f994577cd09caa
-SHA256: 3541a9d4ccd54bd2e81f4a49a47ee1387b5499015eea43908f03b99e89c31e2d
-SHA512: ecd90f6ec38ff89eafe509fcb96b6f9455fbe83d12bdb71c30c12d9a3033b7aa59e0dea5d98cfbc920689ae5ee4f368c04f4045606dbd7d30d862aab8e531763
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Applications graphiques HopeOS : Missions, Bouclier, Anonymat, Coffres, Centre
- Interfaces graphiques de la console hope : missions de pentest (périmètre,
- notes, preuves, identifiants, checklists), sécurité du poste, anonymat,
- coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
- Les actions système passent par pkexec et une liste fermée d'actions.
-
-Package: hopeos-applications
-Architecture: all
-Version: 1.1.0
-Priority: optional
-Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 103
-Depends: hopeos-console (>= 2.2.0), hopeos-radar (>= 2.1.1), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec, zenity
-Recommends: xfce4-terminal, xfce4-screenshooter, mat2, gocryptfs
-Filename: pool/main/hopeos-applications_1.1.0_all.deb
-Size: 26876
-MD5sum: b849506d4bbd848433db0ec4c6aaca89
-SHA1: acc2613a4159389399c03edd211685115718964d
-SHA256: feff03487916dbac2531ade87c81b43cbe492ae51635cef3537cb3f4665516e0
-SHA512: 8cf1cbbe554c1d858e993667c4cd05bb5a17563376e7cdf30fe82dbc3e8894a807b89e2e1b81316fb7f142d00bb01e6030673ca91cc0249e08a0ee0a5f015d79
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Applications graphiques HopeOS : Missions, Bouclier, Anonymat, Coffres, Centre
- Interfaces graphiques de la console hope : missions de pentest (périmètre,
- notes, preuves, identifiants, checklists), sécurité du poste, anonymat,
- coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
- Les actions système passent par pkexec et une liste fermée d'actions.
-
-Package: hopeos-applications
+Package: kerys-applications
 Architecture: all
 Version: 1.2.0
 Priority: optional
 Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Maintainer: Kerys <billy71-hope@users.noreply.github.com>
 Installed-Size: 109
-Depends: hopeos-console (>= 2.2.0), hopeos-radar (>= 2.2.0), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec, zenity
+Depends: kerys-console (>= 2.2.0), kerys-radar (>= 2.2.0), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec, zenity
 Recommends: xfce4-terminal, xfce4-screenshooter, mat2, gocryptfs
-Filename: pool/main/hopeos-applications_1.2.0_all.deb
-Size: 27952
-MD5sum: 7e7c7b0a3d5cebc59e31c9d0d16ca356
-SHA1: 2dd7ebec41a16440d01d0ef22a21c24a38791b43
-SHA256: 5b6c549455ebb56e7230efa07a91ebda10fc3da6ffcf7a6626098cd2e6a046a4
-SHA512: 08dca6977cd18e1c529c9b65d0612becfc0cfc8d567ee4667c2be72cae6bfc4e081763074d0e035e34c061f9ff5e1ba5eea7c4b648e0a164855e9f4604add591
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Applications graphiques HopeOS : Missions, Bouclier, Anonymat, Coffres, Centre
- Interfaces graphiques de la console hope : missions de pentest (périmètre,
+Filename: pool/main/kerys-applications_1.2.0_all.deb
+Size: 27956
+MD5sum: adc24da44aaab578a411b3bb7ae2935f
+SHA1: 69a5300b1ce7383a1dff684e0a35e55710525e02
+SHA256: 476310d3e1903bd38e8fe0b6e162b1b63ea0f63b070e3bf191548ed4956ed1f7
+SHA512: e5cad5c6e92e34982c7d8d711264a5d11bddd7bf037b713c03991ea2bac7b9efca1ebb9c7ed4372760ba46a12ff8a38239d9a3e7e67c59090de048a1c1d114fa
+Homepage: https://github.com/billy71-hope/kerys
+Description: Applications graphiques Kerys : Missions, Bouclier, Anonymat, Coffres, Centre
+ Interfaces graphiques de la console kerys : missions de pentest (périmètre,
  notes, preuves, identifiants, checklists), sécurité du poste, anonymat,
  coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
  Les actions système passent par pkexec et une liste fermée d'actions.
 
-Package: hopeos-console
-Architecture: all
-Version: 2.0.0
-Priority: optional
-Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 304
-Depends: python3 (>= 3.11), sudo, zenity
-Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all
-Filename: pool/main/hopeos-console_2.0.0_all.deb
-Size: 162676
-MD5sum: 246e2e6a66d98b3f7c6ace0e10d19373
-SHA1: 858750b983bd3bafa520f3e7652b56fd30a4d7ba
-SHA256: 37ce46d48d6f55b89bd0f1e140f03c273e85e116d8b01e99e021c1835170a5f3
-SHA512: 93fdf6737837e596cb1d9e3e5b26223b5d9f88dbcb2dbddb550aece6da4e1c087f998eec3d86f22154e9ce3b3ff8d73c1e4a8629f933af43fb41b6c29b1f3afa
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Console « hope » et sécurité du poste HopeOS
- Commande hope (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
- durcissement (hopeos-harden), bouton panique, anonymat, rotation d'identité,
- surveillance antivirus et USB, checklists de pentest.
-
-Package: hopeos-console
-Architecture: all
-Version: 2.1.0
-Priority: optional
-Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 304
-Depends: python3 (>= 3.11), sudo, zenity
-Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all
-Filename: pool/main/hopeos-console_2.1.0_all.deb
-Size: 163216
-MD5sum: 9aa505b1a18a33dfe55732b78d3f8c7d
-SHA1: 9f4bc93f9e30107ea8411e1a5e0811d0121f03d3
-SHA256: 2c3282e3fb71632df9aac630ec2170635a4785a774626a4a31370f9d83ef26ac
-SHA512: fbd6872903faf31c2e2464406334d326791c5f63c3c85d4434a39fc48be30d51cd706552077ec9cfe1e1bf5cac44ef003d768d8647cae73b53002eb9b8f25b50
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Console « hope » et sécurité du poste HopeOS
- Commande hope (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
- durcissement (hopeos-harden), bouton panique, anonymat, rotation d'identité,
- surveillance antivirus et USB, checklists de pentest.
-
-Package: hopeos-console
-Architecture: all
-Version: 2.2.0
-Priority: optional
-Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 323
-Depends: python3 (>= 3.11), sudo, zenity
-Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all, network-manager, wireguard-tools, network-manager-openvpn
-Filename: pool/main/hopeos-console_2.2.0_all.deb
-Size: 168936
-MD5sum: d1ed147179216a1a733c17ab7b87f3d1
-SHA1: 66da398bebbe9c106dd901d31c0f3808aaf0b1ed
-SHA256: a98402a3c6e187e410403eac2358fb0d10495428feca2163edad26b0ac7c3bf8
-SHA512: 2d2fa0f6cd0ab652fb3e835012d6eee8042d66c2b788f8f88f6496f2b6a365e9c2e48f0a333d104315d91dddcbf10f0e9e339630e30902a1191b229a72b79967
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Console « hope » et sécurité du poste HopeOS
- Commande hope (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
- durcissement (hopeos-harden), bouton panique, anonymat, rotation d'identité,
- surveillance antivirus et USB, checklists de pentest.
-
-Package: hopeos-console
+Package: kerys-console
 Architecture: all
 Version: 2.2.1
 Priority: optional
 Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Maintainer: Kerys <billy71-hope@users.noreply.github.com>
 Installed-Size: 324
 Depends: python3 (>= 3.11), sudo, zenity
 Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all, network-manager, wireguard-tools, network-manager-openvpn
-Filename: pool/main/hopeos-console_2.2.1_all.deb
-Size: 168904
-MD5sum: 03a4d51910a312a987027a2a70bd3922
-SHA1: 4884170db242f5b34ee262d549870436898d4d1a
-SHA256: 04a45f5fc5e9da875447b8e2ef9eb92a63587dd3600a9148ab9a644554851f7f
-SHA512: 68863f8bfb333cf5f16003491df54df5e3b70050e826d45b80673a845092a3263075f545f78588d0e802a70cbde90ff7de6a13bd2e787776831b91e1075e03d4
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Console « hope » et sécurité du poste HopeOS
- Commande hope (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
- durcissement (hopeos-harden), bouton panique, anonymat, rotation d'identité,
+Filename: pool/main/kerys-console_2.2.1_all.deb
+Size: 169164
+MD5sum: 7ab54a2bef6e8cf1da303b18b32e6e50
+SHA1: e5aa5138fad3aa51b76bab8e03e499b909672ee5
+SHA256: e49e7078fe4897151c4ffb4041539345038cd6808b7383372200c81031586ec0
+SHA512: 8151a25e4e3ac362cd8d2c1814b34caee19b8ba4f5c9c3afb2989d496211b464d19db116d656e1ad845d0ec9d5882af967cf69c4e18e4868b74b3dff2069ca0c
+Homepage: https://github.com/billy71-hope/kerys
+Description: Console « kerys » et sécurité du poste Kerys
+ Commande kerys (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
+ durcissement (kerys-harden), bouton panique, anonymat, rotation d'identité,
  surveillance antivirus et USB, checklists de pentest.
 
-Package: hopeos-hopeai
+Package: kerys-ia
 Architecture: all
 Version: 2.0.0
 Priority: optional
 Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 64
+Maintainer: Kerys <billy71-hope@users.noreply.github.com>
+Installed-Size: 65
 Depends: python3 (>= 3.11), python3-venv, python3-gi, gir1.2-gtk-4.0, zenity
 Recommends: nodejs, xfce4-terminal
-Filename: pool/main/hopeos-hopeai_2.0.0_all.deb
-Size: 21560
-MD5sum: dba0cc4129fc013ed072e75d7d2cacad
-SHA1: 38e1826d743e5c62c1bd9c2a04daada4281657c4
-SHA256: f8f01f9eedd2dc62564b70f96a07aeec2e1addfbb2291a3f34ef4c1a50c9ec29
-SHA512: b3fb5bf50f1f3f6659b3370057473dc85ee900a3d430d075684ce322a52d1a45f2c09ebb960afe913920b122b105f90ae1a20512e95004ebf6cf66ecd587c7b0
-Homepage: https://github.com/billy71-hope/hopeos
-Description: HopeAI : assistant vocal et texte de HopeOS (propulsé par Claude)
- Assistant intégré à HopeOS : conversation vocale (mot d'activation « Hope »),
+Filename: pool/main/kerys-ia_2.0.0_all.deb
+Size: 21660
+MD5sum: 0553136c12395fce0ba84d12efd6a361
+SHA1: 8099374b2cf376e792a25b58319bada72da6a520
+SHA256: 305cd182e1660e0025dc53cbeb5ebd5ddf6bd195529f2c51e562eef2a85068c8
+SHA512: 90d6a46953b591be7f70ef472ba1e0f183c62e9c032aeb17d3ff5290fab36677f2b1a99bf9232e6e043aacef5c0e6f5dea7ddcaf8b4b0be8335af622a999dbdc
+Homepage: https://github.com/billy71-hope/kerys
+Description: KerysAI : assistant vocal et texte de Kerys (propulsé par Claude)
+ Assistant intégré à Kerys : conversation vocale (mot d'activation « Kerys »),
  outils du poste en lecture seule, commandes soumises à confirmation.
- Connexion à un abonnement Claude via Claude Code (hopeai --login).
+ Connexion à un abonnement Claude via Claude Code (kerysai --login).
 
-Package: hopeos-identite
-Architecture: all
-Version: 2.0.1
-Priority: optional
-Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 65
-Depends: librsvg2-bin
-Recommends: plymouth, fastfetch, lightdm-gtk-greeter
-Filename: pool/main/hopeos-identite_2.0.1_all.deb
-Size: 23972
-MD5sum: 9bb88e0d8401dcb4972b158723027845
-SHA1: 174f0da7b9e9ee3b3915d13394cc0820ebb90cc9
-SHA256: 2991f79ee9c7e2a53c207b222f45dc82f57486877ba55104b09203c3b7b6df81
-SHA512: 31625a333937fda6b55bcd8a4bb0e225fb035f202501fdd0186e73f6604d6026a99ecb1422934709d351f672c5b81459cd38d6323b99d4c4823bf17bb5264a9e
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
- Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
- fonds d'écran, assistant de premier démarrage, raccourcis, applications web
- et rebranding automatique après chaque mise à jour.
-
-Package: hopeos-identite
-Architecture: all
-Version: 2.0.3
-Priority: optional
-Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 119
-Depends: librsvg2-bin
-Recommends: plymouth, fastfetch, lightdm-gtk-greeter
-Filename: pool/main/hopeos-identite_2.0.3_all.deb
-Size: 38248
-MD5sum: d3275198097136d6b9b29841f31fed19
-SHA1: 82b77b727c0ba4fe6242ee907acf44f6888c24d3
-SHA256: b09f0d64dbb900c7d4e30e61461974ecb588d38efa2c6b6e5778610fd3f8fa65
-SHA512: 1bc0e8c9bf9b84cd519d89378516da60e135520013248ee01922a5f173f35fdd0a00fc1086f6e37bfac3b042cb35a4aa6ed8a10a85631908261cf9eebdadc120
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
- Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
- fonds d'écran, assistant de premier démarrage, raccourcis, applications web
- et rebranding automatique après chaque mise à jour.
-
-Package: hopeos-identite
-Architecture: all
-Version: 2.0.4
-Priority: optional
-Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 131
-Depends: librsvg2-bin
-Recommends: plymouth, fastfetch, lightdm-gtk-greeter
-Filename: pool/main/hopeos-identite_2.0.4_all.deb
-Size: 40568
-MD5sum: c62e0e436c1a9ed2e3065ff99d2052c0
-SHA1: 34f54eaf59621c50091e0960c1aa3e850af17a67
-SHA256: 785acab360880238e2fbeb57e1e35ab72fbcfe4852316551f342c863d8db8133
-SHA512: 4e562cef2a12c220768996f536da3820b260d77a2d1b933060c28d8d7a15735fabe1a19720ca19f644946b08a19cc7487df61bdad314c15695131102afb984a3
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
- Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
- fonds d'écran, assistant de premier démarrage, raccourcis, applications web
- et rebranding automatique après chaque mise à jour.
-
-Package: hopeos-identite
-Architecture: all
-Version: 2.0.5
-Priority: optional
-Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 162
-Depends: librsvg2-bin
-Recommends: plymouth, fastfetch, lightdm-gtk-greeter
-Filename: pool/main/hopeos-identite_2.0.5_all.deb
-Size: 46200
-MD5sum: 0d028ed2ee9c82303698a5031e1afdc2
-SHA1: e1f7796cf3d3736aaa11d2c0ca7796d4353c34aa
-SHA256: d35b392a072d3ade7c688d29efdb1136ece67eb7914033f040f60a199a16c9b1
-SHA512: 8381d8bfdaad61ae7345fc58c38ea02d815115519e7b3cd3fba1485b897601187cfe1670cdd4499bef92c625c7770198ce1afeb0400c0206a6438999203b862b
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
- Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
- fonds d'écran, assistant de premier démarrage, raccourcis, applications web
- et rebranding automatique après chaque mise à jour.
-
-Package: hopeos-identite
+Package: kerys-identite
 Architecture: all
 Version: 2.1.0
 Priority: optional
 Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Maintainer: Kerys <billy71-hope@users.noreply.github.com>
 Installed-Size: 408
 Depends: librsvg2-bin, python3-gi, gir1.2-gtk-3.0, python3-gi-cairo
 Recommends: plymouth, fastfetch, lightdm-gtk-greeter, fonts-ibm-plex, rofi, xfce4-docklike-plugin, xfce4-genmon-plugin, xfce4-pulseaudio-plugin, xfce4-power-manager-plugins, conky-all
-Filename: pool/main/hopeos-identite_2.1.0_all.deb
-Size: 75960
-MD5sum: aa504f96e4696722786b02fef5305642
-SHA1: 1674b6607e5a3bd4abcb5e7b78e880171b045816
-SHA256: 85e5e30c2abc43b2dcd02663e2c8cfd5690114ae9f0c9297afaec2762a42f1b1
-SHA512: 72e514a381ccda4bb8c57e8b6fa8dbc6109e1cf55a7c77c6b555ee4019625a2ca5cd4dd6de9b26ee46498a5a567067bf7b1b62e62db79517aa96328026c0a511
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Identité visuelle, accueil et dépôt de mises à jour de HopeOS
+Filename: pool/main/kerys-identite_2.1.0_all.deb
+Size: 76204
+MD5sum: 3c767976cef536bc7cd85979067da04b
+SHA1: f96a6f36e328827390d73b3ed78cdfe9511cbae4
+SHA256: b10e1b7451c3ab8a704a8cc147a097ad5398e97afa762ea68606e023ada712e1
+SHA512: bbbedb8a29b697eea27428ef8111c60c1815d92ef2cecc8f60e45d1c7114a4757608167d470c259b7da4bc38a1be237cff01d8b451b74f06917e80fee27c366b
+Homepage: https://github.com/billy71-hope/kerys
+Description: Identité visuelle, accueil et dépôt de mises à jour de Kerys
  Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
  fonds d'écran, assistant de premier démarrage, raccourcis, applications web
  et rebranding automatique après chaque mise à jour.
 
-Package: hopeos-radar
-Architecture: all
-Version: 2.0.0
-Priority: optional
-Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 294
-Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, nmap, arp-scan, ieee-data, tshark, iw, network-manager
-Recommends: wireshark
-Filename: pool/main/hopeos-radar_2.0.0_all.deb
-Size: 74016
-MD5sum: 37f5ef007977f13389bc142aea8d0c4b
-SHA1: 8ee29664834747acf493b7e75e0deedac4f204ba
-SHA256: ad1c1e87fb881bc26e70263db4ce0fa65b81ddfa26422941d377ac9559078555
-SHA512: b28da2798a44d21a72272dea64f3c2899861df6c19539edf4059322db13a1fad44f395f30389b99cb8af52a29505b64f39959d8aeb85c26d44471ab8e93c4563
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Outils réseau HopeOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
- Cartographie et audit de vulnérabilités du réseau connecté (Radar),
- surveillance défensive continue (Sentinelle), audit Wi-Fi passif,
- audit web non destructif et analyseur de paquets (moteur Wireshark).
- Utilisation réservée aux systèmes administrés ou sous autorisation écrite.
-
-Package: hopeos-radar
-Architecture: all
-Version: 2.1.1
-Priority: optional
-Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
-Installed-Size: 329
-Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, nmap, arp-scan, ieee-data, tshark, iw, network-manager, hydra, nikto, gobuster, nuclei, sqlmap, wpscan, netexec, onesixtyone, john, hashcat, seclists, wordlists, metasploit-framework
-Recommends: wireshark
-Filename: pool/main/hopeos-radar_2.1.1_all.deb
-Size: 81596
-MD5sum: feb62c747b47443dc8d7b694fa463fd8
-SHA1: d29f3a5398b2f43f94cc66f587264ca38dd18b6e
-SHA256: b2c841b4f5d6b8ff628443042e31b18770bfd3f1789a39b37c140f945da020e2
-SHA512: 30c2ca9c9e77fa12e6b17f153ff2c0355724563f258e6259f13aee81e94322c71e970645c006f8e634491fcc7b4a6c12e7de6dc6a59a947969edefd9a415100e
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Outils réseau HopeOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
- Cartographie et audit de vulnérabilités du réseau connecté (Radar),
- surveillance défensive continue (Sentinelle), audit Wi-Fi passif,
- audit web non destructif et analyseur de paquets (moteur Wireshark).
- Utilisation réservée aux systèmes administrés ou sous autorisation écrite.
-
-Package: hopeos-radar
+Package: kerys-radar
 Architecture: all
 Version: 2.2.0
 Priority: optional
 Section: admin
-Maintainer: HopeOS <billy71-hope@users.noreply.github.com>
+Maintainer: Kerys <billy71-hope@users.noreply.github.com>
 Installed-Size: 331
 Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, nmap, arp-scan, ieee-data, tshark, iw, network-manager, hydra, nikto, gobuster, nuclei, sqlmap, wpscan, netexec, onesixtyone, john, hashcat, seclists, wordlists, metasploit-framework
 Recommends: wireshark
-Filename: pool/main/hopeos-radar_2.2.0_all.deb
-Size: 82284
-MD5sum: 11f431f09e2f5e36fcd80dd243406d2a
-SHA1: f2e87a4d393fe80653dfd28fd7975892085390cc
-SHA256: b0991e238ff4ac2679a995f4cf4adfe3961a685f27a201b4f50582ae73aad834
-SHA512: b6dbef2aec47048e61e5293f0c23542705d2f9dea74341751c7c55efb4931da3b023092f52f5799d0544433bf4fc3b1a4ec1440a9c156de9e492374cab190159
-Homepage: https://github.com/billy71-hope/hopeos
-Description: Outils réseau HopeOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
+Filename: pool/main/kerys-radar_2.2.0_all.deb
+Size: 82256
+MD5sum: fd1c0901cac03cce9e071a47505b9fc3
+SHA1: 49857177ba01aabce3c8a8238d45b8e5d08e6718
+SHA256: 9ad37ab0056bef7b858d13d3083ea5e9feacbc87895b1c75ea117b46b7705d7f
+SHA512: 870fdddfd9349c9172cef6eb814d4eecbc2057a5be985f6e44f21b83a5240200753edbed77bd39fc61c9cafb2f1984e3904ef9d0bf127b26e7f105157cf84679
+Homepage: https://github.com/billy71-hope/kerys
+Description: Outils réseau Kerys : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
  Cartographie et audit de vulnérabilités du réseau connecté (Radar),
  surveillance défensive continue (Sentinelle), audit Wi-Fi passif,
  audit web non destructif et analyseur de paquets (moteur Wireshark).

@@ -1,34 +1,34 @@
-# Dépôt de mises à jour HopeOS
+# Dépôt de mises à jour Kerys
 
-Dépôt APT **signé** qui distribue les paquets `hopeos-*` de HopeOS 2.0 « Nova ».
-Ce dépôt ne contient **que des paquets compilés** ; le code source est public : <https://github.com/billy71-hope/hopeos>.
+Dépôt APT **signé** qui distribue les paquets `kerys-*` de Kerys 2.0 « Nova ».
+Ce dépôt ne contient **que des paquets compilés** ; le code source est public : <https://github.com/billy71-hope/kerys>.
 
 ## Paquets
 
 | Paquet | Contenu |
 |---|---|
-| `hopeos-radar` | Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic |
-| `hopeos-console` | Console `hope`, durcissement, panique, anonymat, missions |
-| `hopeos-hopeai` | Assistant HopeAI |
-| `hopeos-applications` | Applications graphiques : Centre de contrôle, Missions, Bouclier, Anonymat, Coffres |
-| `hopeos-identite` | Identité visuelle, accueil, guide d'utilisation, configuration de ce dépôt |
+| `kerys-radar` | Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic |
+| `kerys-console` | Console `kerys`, durcissement, panique, anonymat, missions |
+| `kerys-ia` | Assistant KerysAI |
+| `kerys-applications` | Applications graphiques : Centre de contrôle, Missions, Bouclier, Anonymat, Coffres |
+| `kerys-identite` | Identité visuelle, accueil, guide d'utilisation, configuration de ce dépôt |
 
 ## Utilisation
 
-Sur HopeOS, le dépôt est déjà configuré :
+Sur Kerys, le dépôt est déjà configuré :
 
 ```sh
-sudo hope update
+sudo kerys update
 ```
 
 Sur un autre système Debian ou Kali, à vos risques :
 
 ```sh
-sudo curl -fsSLo /usr/share/keyrings/hopeos-archive-keyring.gpg \
-  https://billy71-hope.github.io/hopeos-updates/hopeos-archive-keyring.gpg
-echo "deb [signed-by=/usr/share/keyrings/hopeos-archive-keyring.gpg] https://billy71-hope.github.io/hopeos-updates stable main" \
-  | sudo tee /etc/apt/sources.list.d/hopeos.list
-sudo apt update && sudo apt install hopeos-radar
+sudo curl -fsSLo /usr/share/keyrings/kerys-archive-keyring.gpg \
+  https://billy71-hope.github.io/kerys-updates/kerys-archive-keyring.gpg
+echo "deb [signed-by=/usr/share/keyrings/kerys-archive-keyring.gpg] https://billy71-hope.github.io/kerys-updates stable main" \
+  | sudo tee /etc/apt/sources.list.d/kerys.list
+sudo apt update && sudo apt install kerys-radar
 ```
 
 ## Clé de signature
@@ -39,4 +39,4 @@ Vérifiez cette empreinte avant d'importer la clé. APT refuse tout index dont l
 
 ## Avertissement
 
-Les outils HopeOS sont destinés aux tests d'intrusion **autorisés**, à la défense et à l'administration de réseaux. Leur usage sur un système sans l'autorisation écrite de son propriétaire est illégal.
+Les outils Kerys sont destinés aux tests d'intrusion **autorisés**, à la défense et à l'administration de réseaux. Leur usage sur un système sans l'autorisation écrite de son propriétaire est illégal.

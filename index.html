@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'">
 <meta name="referrer" content="no-referrer">
-<title>HopeOS — dépôt de mises à jour</title>
+<title>Kerys — dépôt de mises à jour</title>
 <style>
 :root{--color-bg:#05080F;--color-surface:#0B1220;--color-line:rgba(148,163,184,.16);--color-accent:#22D3EE;
 --color-text:#E2E8F0;--color-muted:#94A3B8;--space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-6:1.5rem;
@@ -33,25 +33,25 @@ footer{margin-top:var(--space-12);font-size:.8125rem;color:var(--color-muted)}
 </head>
 <body>
 <main>
-  <div class="brand">HOPEOS 2.0 · NOVA</div>
+  <div class="brand">KERYS 2.0 · NOVA</div>
   <h1>Dépôt de mises à jour</h1>
-  <p>Paquets officiels de HopeOS, distribués via APT et signés. Sur HopeOS, ce dépôt est déjà configuré : lancez simplement <code>sudo hope update</code>.</p>
+  <p>Paquets officiels de Kerys, distribués via APT et signés. Sur Kerys, ce dépôt est déjà configuré : lancez simplement <code>sudo kerys update</code>.</p>
 
   <h2>Paquets</h2>
   <div class="grid">
-    <div class="card"><b>hopeos-radar</b><span>Radar, Sentinelle, Wi-Fi, Web, Trafic</span></div>
-    <div class="card"><b>hopeos-console</b><span>Console hope, durcissement, missions</span></div>
-    <div class="card"><b>hopeos-hopeai</b><span>Assistant HopeAI</span></div>
-    <div class="card"><b>hopeos-identite</b><span>Identité visuelle et accueil</span></div>
+    <div class="card"><b>kerys-radar</b><span>Radar, Sentinelle, Wi-Fi, Web, Trafic</span></div>
+    <div class="card"><b>kerys-console</b><span>Console kerys, durcissement, missions</span></div>
+    <div class="card"><b>kerys-ia</b><span>Assistant KerysAI</span></div>
+    <div class="card"><b>kerys-identite</b><span>Identité visuelle et accueil</span></div>
   </div>
 
   <h2>Clé de signature</h2>
   <p>Empreinte à vérifier avant tout import :</p>
   <pre>D9F6 7454 5EE7 8C28 298E  161B 6D85 B2BB A5AC 95D6</pre>
-  <p><a href="hopeos-archive-keyring.asc">Clé publique (format ASCII)</a> · <a href="hopeos-archive-keyring.gpg">clé publique (binaire)</a></p>
+  <p><a href="kerys-archive-keyring.asc">Clé publique (format ASCII)</a> · <a href="kerys-archive-keyring.gpg">clé publique (binaire)</a></p>
 
   <h2>Configuration manuelle</h2>
-  <pre>deb [signed-by=/usr/share/keyrings/hopeos-archive-keyring.gpg] https://billy71-hope.github.io/hopeos-updates stable main</pre>
+  <pre>deb [signed-by=/usr/share/keyrings/kerys-archive-keyring.gpg] https://billy71-hope.github.io/kerys-updates stable main</pre>
 
   <footer>Outils réservés aux tests d'intrusion autorisés, à la défense et à l'administration de réseaux.</footer>
 </main>
