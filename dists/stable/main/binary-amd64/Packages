@@ -20,6 +20,28 @@ Description: Applications graphiques hopOS : Missions, Bouclier, Anonymat, Coffr
  coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
  Les actions système passent par pkexec et une liste fermée d'actions.
 
+Package: hopos-applications
+Architecture: all
+Version: 1.2.1
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 109
+Depends: hopos-console (>= 2.2.0), hopos-radar (>= 2.2.0), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec, zenity
+Recommends: gnome-terminal | xfce4-terminal, mat2, gocryptfs
+Filename: pool/main/hopos-applications_1.2.1_all.deb
+Size: 27972
+MD5sum: c40f83912bd748e1111e76456bd7ef25
+SHA1: 4a78f355b198da899191b9a95b5e4ababfbc414a
+SHA256: 7e9e4697b9949ed9235714e82b8e6e80a1d83ea3bc262280010ddc84fb7c6456
+SHA512: 62864d0b2bcbe2df725ec9d8532de67647c71e4434e16e23292a1bcb10016a080a8a1645d1d6b262a11fde3bebca046baf618a1d55a0f0d2ecd1f71c96d1a429
+Homepage: https://github.com/billy71-hope/hopos
+Description: Applications graphiques hopOS : Missions, Bouclier, Anonymat, Coffres, Centre
+ Interfaces graphiques de la console hopos : missions de pentest (périmètre,
+ notes, preuves, identifiants, checklists), sécurité du poste, anonymat,
+ coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
+ Les actions système passent par pkexec et une liste fermée d'actions.
+
 Package: hopos-console
 Architecture: all
 Version: 2.2.1
@@ -41,6 +63,48 @@ Description: Console « hopos » et sécurité du poste hopOS
  durcissement (hopos-harden), bouton panique, anonymat, rotation d'identité,
  surveillance antivirus et USB, checklists de pentest.
 
+Package: hopos-console
+Architecture: all
+Version: 2.2.2
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 326
+Depends: python3 (>= 3.11), sudo, zenity
+Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all, network-manager, wireguard-tools, network-manager-openvpn
+Filename: pool/main/hopos-console_2.2.2_all.deb
+Size: 168876
+MD5sum: ac7e5c71b8602cc154027df844c2b2eb
+SHA1: 1da417a27c4080ec4a61c2e0f7364e1e4fc28a6c
+SHA256: f4f846980898eea6dbb4afe9e0c7283bf5cbc670ca5a5799dee3a931d2f880d0
+SHA512: 2657aa8eeaaf55fbc3d3355eb118af9e9212032dfed59cf1cc3ef5b613b02ec1e0e4804d627277137a82eea6c644fd3fa2ef5e77125c289aab9b39fd4ba2e688
+Homepage: https://github.com/billy71-hope/hopos
+Description: Console « hopos » et sécurité du poste hopOS
+ Commande hopos (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
+ durcissement (hopos-harden), bouton panique, anonymat, rotation d'identité,
+ surveillance antivirus et USB, checklists de pentest.
+
+Package: hopos-gnome
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 88
+Depends: gdm3, gnome-shell, gnome-session, gnome-terminal, nautilus, gnome-control-center, gnome-shell-extension-dashtodock, gnome-shell-extension-appindicator, dconf-cli, libglib2.0-bin, libglib2.0-dev-bin, librsvg2-bin, plymouth, hopos-identite (>= 2.2.0)
+Recommends: fonts-ibm-plex, gnome-text-editor, gnome-calculator, gnome-system-monitor, loupe, file-roller, gnome-disk-utility, gnome-tweaks
+Filename: pool/main/hopos-gnome_1.0.0_all.deb
+Size: 28928
+MD5sum: 1340793bd719097b276b32b581894cc8
+SHA1: 33c2dee48de08892ef90c81b434cbdd7125be644
+SHA256: d04f28027a3d32ba0b35c9a6555891e9eeff8f2c7d5dd8ded6526e61f3d5d14c
+SHA512: fef19fb14ba245e751df6da6baf2197bcfb52317160b03fb5cf7c5aeba564999ddf65c0433adb09c15b6fb0289c14d40e2fcc05eeddc76d51564e4bd20588a0e
+Homepage: https://github.com/billy71-hope/hopos
+Description: Bureau GNOME de hopOS : connexion, démarrage et bureau aux couleurs de hopOS
+ Remplace le bureau XFCE de Kali par GNOME : écran de connexion hopOS (GDM),
+ logo hopOS au démarrage (Plymouth), fond d'écran, dock, applications favorites,
+ terminal noir et raccourcis hopOS. hopos-gnome retirer-xfce désinstalle l'ancien bureau.
+
 Package: hopos-ia
 Architecture: all
 Version: 2.0.0
@@ -56,6 +120,27 @@ MD5sum: d755731771fa79d961aa4b86cfce25e5
 SHA1: 6185c81e073c585bd411779007a335b7dadf097f
 SHA256: 8ff1985f45c776a9d9fb81afa84923af275ac69b0885870b35b0ef17c8ec4f5a
 SHA512: 119b3f7210853e02cf00cbf9e0f591331ba1b27737ca815cba49ae6e0f31b976f9dfaaefbe98af7c0739bd2de1f8bb23877f58b1f6d4ef74ac3ba58d17669fdb
+Homepage: https://github.com/billy71-hope/hopos
+Description: hopAI : assistant vocal et texte de hopOS (propulsé par Claude)
+ Assistant intégré à hopOS : conversation vocale (mot d'activation « hopOS »),
+ outils du poste en lecture seule, commandes soumises à confirmation.
+ Connexion à un abonnement Claude via Claude Code (hopai --login).
+
+Package: hopos-ia
+Architecture: all
+Version: 2.0.1
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 65
+Depends: python3 (>= 3.11), python3-venv, python3-gi, gir1.2-gtk-4.0, zenity
+Recommends: nodejs, gnome-terminal | xfce4-terminal
+Filename: pool/main/hopos-ia_2.0.1_all.deb
+Size: 21716
+MD5sum: d149402e4f07c610e2267d1631165e14
+SHA1: 951573f13e62603c2ad0cf9738951228115dbfed
+SHA256: e27c44ab274055fde20dd4eda5c6ef7ffd12dff5a74b4e01f1367dd1468991b5
+SHA512: 8363f5fb13ad3728d42a064878f504953ce1caf33f4dec12507a7a49a2701aef642b94b8cf83bf73829271f5658803b412387fbb21b012a2983381825a789a08
 Homepage: https://github.com/billy71-hope/hopos
 Description: hopAI : assistant vocal et texte de hopOS (propulsé par Claude)
  Assistant intégré à hopOS : conversation vocale (mot d'activation « hopOS »),
@@ -119,6 +204,27 @@ MD5sum: 7d850bb1f787f6f377e0b20f29500326
 SHA1: 060dfd155bff1aaa7052e77419371258613cdaf5
 SHA256: a7c76b9d9f849d77aec533843bc9a5d0603995f48115dd7be00552b3f77b304e
 SHA512: eab68a34d51060f4408aca72025e86c2fae56f86c56bf1ef5fc9917aa3f1b3f0581a1a627002d9f550fb37399b19571c6242112a3b40a53a1590ab20ff028acc
+Homepage: https://github.com/billy71-hope/hopos
+Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
+Package: hopos-identite
+Architecture: all
+Version: 2.2.1
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 424
+Depends: librsvg2-bin, python3-gi, gir1.2-gtk-3.0, python3-gi-cairo
+Recommends: plymouth, fastfetch, fonts-ibm-plex, hopos-gnome
+Filename: pool/main/hopos-identite_2.2.1_all.deb
+Size: 78760
+MD5sum: c51b0b1e954eb80f8e308dcc0f00d0ce
+SHA1: 3b988c8251a8603856fd8eff60d1770bf525e605
+SHA256: 82e8071a56d4bef0328f72296214506c871048b2b4b3acb047e4e8774fdbf98d
+SHA512: ce20b6edbce86604ad153aa29899cb2a0c2b67f3c694f5a55ac292b24eea91cbaaeba7f740db9836033518a37d8a0f08fffff79657e9a7e80a7a41dda10e5678
 Homepage: https://github.com/billy71-hope/hopos
 Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
  Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
