@@ -42,6 +42,28 @@ Description: Applications graphiques hopOS : Missions, Bouclier, Anonymat, Coffr
  coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
  Les actions système passent par pkexec et une liste fermée d'actions.
 
+Package: hopos-applications
+Architecture: all
+Version: 1.2.2
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 109
+Depends: hopos-console (>= 2.2.0), hopos-radar (>= 2.2.0), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, pkexec, zenity
+Recommends: gnome-terminal | xfce4-terminal, mat2, gocryptfs
+Filename: pool/main/hopos-applications_1.2.2_all.deb
+Size: 27964
+MD5sum: b2fffeaa2609161ac047f05c24604f01
+SHA1: 5258f6794d2936e76901a8b3509688d3d7766dc3
+SHA256: 30ea7a671d0d470948ce8ae26eb8462c11722f67067c4016d70f07f45fc48cf2
+SHA512: 64942729177a85acf282b17620b32e63c49f36557b970bdb02c3097c275bd651345162b71595eb23ae2890cf919353c11d40f7cb7e52d56c0678e976aaee93a9
+Homepage: https://github.com/billy71-hope/hopos
+Description: Applications graphiques hopOS : Missions, Bouclier, Anonymat, Coffres, Centre
+ Interfaces graphiques de la console hopos : missions de pentest (périmètre,
+ notes, preuves, identifiants, checklists), sécurité du poste, anonymat,
+ coffres chiffrés et centre de contrôle (lanceur, apparence, mises à jour).
+ Les actions système passent par pkexec et une liste fermée d'actions.
+
 Package: hopos-console
 Architecture: all
 Version: 2.2.1
@@ -99,6 +121,27 @@ MD5sum: c377533d57ab334e89b61c56e7f479ad
 SHA1: 0baed0789c38a800c8c3071e5b9f1f29587eca3b
 SHA256: 8dd77ca86428d73a2c3620b5bf566875e5da988dc0c6a582000aa3b212880917
 SHA512: 8d0ef5057a474c3fb93b371096cf22333fc315252b5ef1a2e84513251362ce82667ce503db069401e1d55d7dfff9d0ce7c306a28afac20e160555886a94e2dc0
+Homepage: https://github.com/billy71-hope/hopos
+Description: Console « hopos » et sécurité du poste hopOS
+ Commande hopos (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
+ durcissement (hopos-harden), bouton panique, anonymat, rotation d'identité,
+ surveillance antivirus et USB, checklists de pentest.
+
+Package: hopos-console
+Architecture: all
+Version: 2.2.4
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 326
+Depends: python3 (>= 3.11), sudo, zenity
+Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all, network-manager, wireguard-tools, network-manager-openvpn
+Filename: pool/main/hopos-console_2.2.4_all.deb
+Size: 169136
+MD5sum: e4f3f82145761b164ef3dcfc67103f7c
+SHA1: 18cc232ed1c78cdb8e63031e07ca4c4d68164eac
+SHA256: 102a0b86c7d6173680052074570317a6a474a90c2ad9afa3d6f2e4950d581c58
+SHA512: 4618792a34bfc0bbad56b02e2508bfb91ac95e608193cd3a90a7ffce8c4d4472bc9f367f85bcc108c2791bdfbed78ff9adb77b4d4d4acda1fe471266bc1afea8
 Homepage: https://github.com/billy71-hope/hopos
 Description: Console « hopos » et sécurité du poste hopOS
  Commande hopos (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
@@ -168,6 +211,27 @@ Description: Bureau GNOME de hopOS : connexion, démarrage et bureau aux couleur
  logo hopOS au démarrage (Plymouth), fond d'écran, dock, applications favorites,
  terminal noir et raccourcis hopOS. hopos-gnome retirer-xfce désinstalle l'ancien bureau.
 
+Package: hopos-gnome
+Architecture: all
+Version: 1.0.3
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 95
+Depends: gdm3, gnome-shell, gnome-session, gnome-terminal, nautilus, gnome-control-center, gnome-shell-extension-dashtodock, gnome-shell-extension-appindicator, dconf-cli, libglib2.0-bin, libglib2.0-dev-bin, librsvg2-bin, plymouth, gnome-screenshot, hopos-identite (>= 2.2.0)
+Recommends: fonts-ibm-plex, gnome-text-editor, gnome-calculator, gnome-system-monitor, loupe, file-roller, gnome-disk-utility, gnome-tweaks
+Filename: pool/main/hopos-gnome_1.0.3_all.deb
+Size: 30632
+MD5sum: ec700e956cdb4cbdb3669ba6926e97db
+SHA1: 591b72b4ecff6ba82200cc13cef457431b18c831
+SHA256: b2047f6dfc6cd75d9fc28c98d0c3435ad562846c1af98719c1d5f907ec9ae852
+SHA512: af018ad46f8574448c94639ba318087e66da81b5c97c0267f422bfb7ec4fe34843a5b66ad1b41c86f6b8be49c5fed3732659a762017e2ff731dc3eb07e537fb3
+Homepage: https://github.com/billy71-hope/hopos
+Description: Bureau GNOME de hopOS : connexion, démarrage et bureau aux couleurs de hopOS
+ Remplace le bureau XFCE de Kali par GNOME : écran de connexion hopOS (GDM),
+ logo hopOS au démarrage (Plymouth), fond d'écran, dock, applications favorites,
+ terminal noir et raccourcis hopOS. hopos-gnome retirer-xfce désinstalle l'ancien bureau.
+
 Package: hopos-ia
 Architecture: all
 Version: 2.0.0
@@ -204,6 +268,27 @@ MD5sum: d149402e4f07c610e2267d1631165e14
 SHA1: 951573f13e62603c2ad0cf9738951228115dbfed
 SHA256: e27c44ab274055fde20dd4eda5c6ef7ffd12dff5a74b4e01f1367dd1468991b5
 SHA512: 8363f5fb13ad3728d42a064878f504953ce1caf33f4dec12507a7a49a2701aef642b94b8cf83bf73829271f5658803b412387fbb21b012a2983381825a789a08
+Homepage: https://github.com/billy71-hope/hopos
+Description: hopAI : assistant vocal et texte de hopOS (propulsé par Claude)
+ Assistant intégré à hopOS : conversation vocale (mot d'activation « hopOS »),
+ outils du poste en lecture seule, commandes soumises à confirmation.
+ Connexion à un abonnement Claude via Claude Code (hopai --login).
+
+Package: hopos-ia
+Architecture: all
+Version: 2.0.2
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 65
+Depends: python3 (>= 3.11), python3-venv, python3-gi, gir1.2-gtk-4.0, zenity
+Recommends: nodejs, gnome-terminal | xfce4-terminal
+Filename: pool/main/hopos-ia_2.0.2_all.deb
+Size: 21712
+MD5sum: 6396e2d7febad9dfcada24e306777726
+SHA1: e2af394ec0000a97a43ecc93d5a140107c3c6b3e
+SHA256: dab2c27a7f83768248a6d07ff44c24bc2209e77d1b4268899a0f27fe12f91d5f
+SHA512: a0f2d577e4208158de2b0683684c1f63eabb8d1f8a90a03f63ed3f698e252524b69bf77fa9bffa8e837707b0dc0ccee8a24a6ce840ce41398fe062134d450fef
 Homepage: https://github.com/billy71-hope/hopos
 Description: hopAI : assistant vocal et texte de hopOS (propulsé par Claude)
  Assistant intégré à hopOS : conversation vocale (mot d'activation « hopOS »),
@@ -314,6 +399,50 @@ Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
  Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
  fonds d'écran, assistant de premier démarrage, raccourcis, applications web
  et rebranding automatique après chaque mise à jour.
+
+Package: hopos-identite
+Architecture: all
+Version: 2.2.3
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 426
+Depends: librsvg2-bin, python3-gi, gir1.2-gtk-3.0, python3-gi-cairo
+Recommends: plymouth, fastfetch, fonts-ibm-plex, hopos-gnome
+Filename: pool/main/hopos-identite_2.2.3_all.deb
+Size: 79160
+MD5sum: 576441b3d055a2b163bcc5c221448452
+SHA1: 298db3880caf0f5ff75ce0ea6f64e2128fb368ca
+SHA256: 7a02cf1da7c1f69bed55cfb956ebffcf951837e8d2908c1747f5087e57d54689
+SHA512: 6b1439f488e030221af28770b70af0423f57e53a037a67e15ff6316ca565385690ed36af3a2af1ec76652e44ef3e911c9fb2d05d9076f63e2d5d6f7655fcbbca
+Homepage: https://github.com/billy71-hope/hopos
+Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
+Package: hopos-navigateur
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 11
+Provides: firefox
+Depends: gnupg, apt
+Filename: pool/main/hopos-navigateur_1.0.0_all.deb
+Size: 9788
+MD5sum: 15dc6576f7865de6868bb403cb872da8
+SHA1: d5f74f0504da4b3f7eee9949eddb96c82e529790
+SHA256: 3275446e48be67f502e7e103239d155e626ab97ee5e9dcc88d52a4ad5aa461cd
+SHA512: 1b6ae35acec07c4b8105bf7263b1c936e669f134c9d397f27becccc54c9546c634ff8a7936f9a58be0685fbfb6d8343863d3fa70ab1dbb83a71b6db9669447b1
+Homepage: https://github.com/billy71-hope/hopos
+Description: Google Chrome, navigateur de hopOS, à la place de Firefox
+ Ajoute le dépôt officiel de Google (clé vérifiée par son empreinte) et règle Chrome comme
+ navigateur par défaut, avec des règles de confidentialité hopOS (télémétrie coupée, WebRTC
+ limité, DNS de hopOS respecté, signets de sécurité). « sudo hopos-navigateur installer »
+ installe Chrome et retire Firefox. Fournit « firefox » pour que le retrait de Firefox
+ n'emporte pas les paquets de bureau de la base qui le demandent.
 
 Package: hopos-radar
 Architecture: all
