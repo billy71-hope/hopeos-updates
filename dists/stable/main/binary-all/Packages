@@ -104,6 +104,27 @@ Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
  fonds d'écran, assistant de premier démarrage, raccourcis, applications web
  et rebranding automatique après chaque mise à jour.
 
+Package: hopos-identite
+Architecture: all
+Version: 2.2.0
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 424
+Depends: librsvg2-bin, python3-gi, gir1.2-gtk-3.0, python3-gi-cairo
+Recommends: plymouth, fastfetch, lightdm-gtk-greeter, fonts-ibm-plex, rofi, xfce4-docklike-plugin, xfce4-genmon-plugin, xfce4-pulseaudio-plugin, xfce4-power-manager-plugins, conky-all
+Filename: pool/main/hopos-identite_2.2.0_all.deb
+Size: 78592
+MD5sum: 7d850bb1f787f6f377e0b20f29500326
+SHA1: 060dfd155bff1aaa7052e77419371258613cdaf5
+SHA256: a7c76b9d9f849d77aec533843bc9a5d0603995f48115dd7be00552b3f77b304e
+SHA512: eab68a34d51060f4408aca72025e86c2fae56f86c56bf1ef5fc9917aa3f1b3f0581a1a627002d9f550fb37399b19571c6242112a3b40a53a1590ab20ff028acc
+Homepage: https://github.com/billy71-hope/hopos
+Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
 Package: hopos-radar
 Architecture: all
 Version: 2.2.0
