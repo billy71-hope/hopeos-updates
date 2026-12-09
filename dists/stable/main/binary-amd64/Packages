@@ -148,6 +148,27 @@ Description: Console « hopos » et sécurité du poste hopOS
  durcissement (hopos-harden), bouton panique, anonymat, rotation d'identité,
  surveillance antivirus et USB, checklists de pentest.
 
+Package: hopos-console
+Architecture: all
+Version: 2.2.5
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 326
+Depends: python3 (>= 3.11), sudo, zenity
+Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all, network-manager, wireguard-tools, network-manager-openvpn
+Filename: pool/main/hopos-console_2.2.5_all.deb
+Size: 169680
+MD5sum: 398c42f1aff3e744601885a316392341
+SHA1: c9d7782642a82ba6df5ba5a38f4c1918274e215e
+SHA256: 77fdbcdf984d85f46c419b9274632d32f1ffc5c0c4af1e23645cd1d80af2e937
+SHA512: 461a4836de8221eb855461ad907d90d5de7f38e32f75e6c7bcf5a33d0252fd2b5ad580355a87608316489996a7b727dfafbefad1e06a14532e795171eb3eba13
+Homepage: https://github.com/billy71-hope/hopos
+Description: Console « hopos » et sécurité du poste hopOS
+ Commande hopos (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
+ durcissement (hopos-harden), bouton panique, anonymat, rotation d'identité,
+ surveillance antivirus et USB, checklists de pentest.
+
 Package: hopos-gnome
 Architecture: all
 Version: 1.0.0
@@ -316,6 +337,27 @@ Description: hopAI : assistant vocal et texte de hopOS (propulsé par Claude)
  outils du poste en lecture seule, commandes soumises à confirmation.
  Connexion à un abonnement Claude via Claude Code (hopai --login).
 
+Package: hopos-ia
+Architecture: all
+Version: 2.0.3
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 64
+Depends: python3 (>= 3.11), python3-venv, python3-gi, gir1.2-gtk-4.0, zenity
+Recommends: nodejs, gnome-terminal | xfce4-terminal
+Filename: pool/main/hopos-ia_2.0.3_all.deb
+Size: 21548
+MD5sum: f93f5af40921d0f3831252c2cad013bf
+SHA1: 849618c31c57b9af1499a7c5c405ebe6a126a33c
+SHA256: 58c7bb0b7b0495930d64635a9b173f05828493d806376506f86d02c937c979f1
+SHA512: ceb7114b68bdec2d927216fcf2ecbb2fc46101a4111f2858259d9de23c2e5cd455d306c3a9f79855d233d956283ee87601ad8c67cdab8095a47625d0a2152646
+Homepage: https://github.com/billy71-hope/hopos
+Description: hopAI : assistant vocal et texte de hopOS (propulsé par Claude)
+ Assistant intégré à hopOS : conversation vocale (mot d'activation « hopOS »),
+ outils du poste en lecture seule, commandes soumises à confirmation.
+ Connexion à un abonnement Claude via Claude Code (hopai --login).
+
 Package: hopos-identite
 Architecture: all
 Version: 2.1.0
@@ -463,6 +505,27 @@ Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
  fonds d'écran, assistant de premier démarrage, raccourcis, applications web
  et rebranding automatique après chaque mise à jour.
 
+Package: hopos-identite
+Architecture: all
+Version: 2.2.5
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 426
+Depends: librsvg2-bin, python3-gi, gir1.2-gtk-3.0, python3-gi-cairo
+Recommends: plymouth, fastfetch, fonts-ibm-plex, hopos-gnome
+Filename: pool/main/hopos-identite_2.2.5_all.deb
+Size: 79572
+MD5sum: 2299c66d774f52c2cf64d32dd7015b13
+SHA1: 5bf37dd9ca1d1ca68de185261ef007c191325ef5
+SHA256: 86b9d63d8221989b23e7927ff3ea419ee951b2b3450d2553c3174f916354ab8d
+SHA512: 8310c20c952ef872bda3d63f3a22342f100de42661b5240ac4bfa755ebfdef3c425ac80f350c6379167046d3c51dc41e900892d0b136a5b20c3ebdf3044f8af5
+Homepage: https://github.com/billy71-hope/hopos
+Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
 Package: hopos-navigateur
 Architecture: all
 Version: 1.0.0
@@ -547,6 +610,28 @@ MD5sum: c8c4206cedd4bde6365e223e50f22218
 SHA1: 7563fc53f0920191213bed39342479f942997cd3
 SHA256: ffcc7587c22a8a2765379a3b1e8e1e467a39bcc06debd6c6ebf37270fee27627
 SHA512: 66ca1fb0eee57bc541ab261a6c32ffaf1941a6d12e14c967ba8b77dd8f5c26fb0a76fdb9061be183156646f5cd9c2dec0e7cc655bc4a163d4fb0cc2fdc67573b
+Homepage: https://github.com/billy71-hope/hopos
+Description: Outils réseau hopOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
+ Cartographie et audit de vulnérabilités du réseau connecté (Radar),
+ surveillance défensive continue (Sentinelle), audit Wi-Fi passif,
+ audit web non destructif et analyseur de paquets (moteur Wireshark).
+ Utilisation réservée aux systèmes administrés ou sous autorisation écrite.
+
+Package: hopos-radar
+Architecture: all
+Version: 2.2.1
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 331
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, nmap, arp-scan, ieee-data, tshark, iw, network-manager, hydra, nikto, gobuster, nuclei, sqlmap, wpscan, netexec, onesixtyone, john, hashcat, seclists, wordlists, metasploit-framework
+Recommends: wireshark
+Filename: pool/main/hopos-radar_2.2.1_all.deb
+Size: 82108
+MD5sum: d71488a4c4129b64edb3650d79081b40
+SHA1: c3f7d04545cb232d23fd893abd739b3d8c734edd
+SHA256: ead8a052b22d2655f000ba7c37b092b9d493b6b66c48ce727e97a74fdba58d55
+SHA512: b773a7b2a1973c6cea74de38b075593f5b32cea7081f7d3e78d847ae5a3cd0072999c1a7d8e335519a156e0bb3e237a55b16b479901a7f72dcdc7208d2d12202
 Homepage: https://github.com/billy71-hope/hopos
 Description: Outils réseau hopOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
  Cartographie et audit de vulnérabilités du réseau connecté (Radar),
