@@ -526,6 +526,27 @@ Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
  fonds d'écran, assistant de premier démarrage, raccourcis, applications web
  et rebranding automatique après chaque mise à jour.
 
+Package: hopos-identite
+Architecture: all
+Version: 2.2.6
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 428
+Depends: librsvg2-bin, python3-gi, gir1.2-gtk-3.0, python3-gi-cairo
+Recommends: plymouth, fastfetch, fonts-ibm-plex, hopos-gnome
+Filename: pool/main/hopos-identite_2.2.6_all.deb
+Size: 79992
+MD5sum: 4cee1fc2d6b02e1cb431c4c2eeab8f31
+SHA1: caa46e0eebc3c3c1ec7f33eeb3b4572e77b65d16
+SHA256: dadd938dc7e90e97e3eab2ba5cacd471f9503ff89b5366c2d67729a3dfc258e0
+SHA512: 9fdf55dcf9697757e5397acf58adc5fa11985d7cf7069c91a161fdd055e6d200ef6d69bc495a3b0328bdcedff62dd145e6d2a391eb0bdb1b4e723d190ff401b8
+Homepage: https://github.com/billy71-hope/hopos
+Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
 Package: hopos-navigateur
 Architecture: all
 Version: 1.0.0
