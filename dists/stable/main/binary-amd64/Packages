@@ -190,6 +190,26 @@ Description: Console « hopos » et sécurité du poste hopOS
  durcissement (hopos-harden), bouton panique, anonymat, rotation d'identité,
  surveillance antivirus et USB, checklists de pentest.
 
+Package: hopos-developpement
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 1
+Depends: hopos-identite
+Recommends: ansible, apache2, apache2-utils, blender, bundler, caddy, cargo, certbot, composer, docker-buildx, docker-compose, docker.io, ffmpeg, filezilla, fonts-firacode, gimp, git-lfs, golang-go, gradle, httpie, hugo, inkscape, jpegoptim, jq, krita, kubectl, lazygit, mariadb-server, maven, mkcert, neovim, nginx, openjdk-21-jdk, optipng, php, php-cli, php-fpm, podman, postgresql, python3-certbot-nginx, python3-poetry, redis-server, remmina, ruby-full, rustc, siege, sqlite3, sqlitebrowser, tmux, webp, wrk, yarnpkg, yq
+Filename: pool/main/hopos-developpement_1.0.0_all.deb
+Size: 1332
+MD5sum: ba1ca622f97dc841e8c83bc1b7234e00
+SHA1: 3a9640bd3ec50b3dfc0bf5359307c43da8985e55
+SHA256: 26f0d67214ce7325ebe116a33bd84cf04ac1d8599898a2694cbefe8f29ec3083
+SHA512: c9a340f8c2058af1cf2d36b719e21227859397100b894c4869f735cb903f7ac7e60bf3c47fefb0c76f5bea9d552e5140bc8a4af3d6a78b02be045f409f750194
+Homepage: https://github.com/billy71-hope/hopos
+Description: Développement, serveurs et création pour hopOS (édition légère)
+ Langages et outils de développement, serveurs et bases de données (arrêtés par défaut),
+ Docker, Podman, et logiciels de création (Inkscape, GIMP, Krita, Blender).
+
 Package: hopos-gnome
 Architecture: all
 Version: 1.0.0
@@ -678,6 +698,27 @@ Description: Google Chrome, navigateur de hopOS, à la place de Firefox
  limité, DNS de hopOS respecté, signets de sécurité). « sudo hopos-navigateur installer »
  installe Chrome et retire Firefox. Fournit « firefox » pour que le retrait de Firefox
  n'emporte pas les paquets de bureau de la base qui le demandent.
+
+Package: hopos-outils-debian
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 1
+Depends: hopos-identite, hopos-outils
+Recommends: 7zip, aesfix, aeskeyfind, afflib-tools, afl++, aircrack-ng, altdns, android-sdk, apache2, apktool, arjun, arping, assetfinder, autopsy, bettercap, bettercap-ui, binwalk, bluez, braa, bruteforce-luks, bruteforce-salted-openssl, bruteforce-wallet, brutespray, btscanner, bully, cabextract, cadaver, capstone-tool, ccrypt, cewl, changeme, chaosreader, chirp, chkrootkit, chntpw, cisco7crack, clamav, clang, cloud-enum, cmospwd, cntlm, cosign, cowpatty, crack, creddump7, crunch, cryptsetup, cryptsetup-initramfs, cryptsetup-nuke-password, cutecom, cutycapt, darkstat, dc3dd, dcfldd, default-mysql-server, dhcpig, dirb, dirsearch, dislocker, dmitry, dns2tcp, dnsenum, dnsmap, dnsrecon, dnstracer, dnstwist, dnswalk, driftnet, dsniff, edb-debugger, electrum, ettercap-graphical, ewf-tools, exiflooter, exifprobe, exiv2, ext3grep, ext4magic, extundelete, fatcat, fcrackzip, fierce, firewalk, flashrom, foremost, forensic-artifacts, forensics-colorize, fping, freeradius, fwbuilder, galleta, gdb, gitleaks, goldeneye, gpart, gparted, graudit, grokevt, gsocket, gtkhash, guymager, hackrf, hashcat, hashdeep, hashid, hashrat, hcxtools, hexwalk, horst, hping3, httrack, hydra, ike-scan, inspectrum, instaloader, iodine, ipv6toolkit, irpas, iw, john, kustomize, libhivex-bin, libimage-exiftool-perl, libjpeg62-turbo-dev, libsmali-java, lvm2, lynis, mac-robber, macchanger, magicrescue, maskprocessor, masscan, mdbtools, mdk3, mdk4, medusa, memdump, metacam, minicom, miredo, missidentify, multimon-ng, myrescue, nasm, nasty, nbtscan, ncat, ncrack, netdiscover, netmask, netsniff-ng, nikto, nmap, nmapsi4, onesixtyone, openocd, ophcrack, ophcrack-cli, p0f, parsero, parted, pasco, patator, pdfcrack, php, php-mysql, pixiewps, plaso, pnscan, pocsuite3, polenum, pompem, princeprocessor, proxychains4, proxytunnel, pst-utils, ptunnel, python3-capstone, python3-dfdatetime, python3-dfvfs, python3-dfwinreg, python3-distorm3, python3-ldapdomaindump, python3-pyinstaller, python3-shodan, qemu-system-x86, qemu-user, rarcrack, raven, readpe, reaver, recon-ng, recordmydesktop, recoverdm, recoverjpeg, redsocks, reglookup, regripper, rephrase, rfdump, rfkill, rifiuti, rifiuti2, rkhunter, rsakeyfind, safecopy, samdump2, sbd, scalpel, scrounge-ntfs, shed, sherlock, siege, sipcrack, sipsak, sipvicious, sleuthkit, slowhttptest, smbmap, snowdrop, sploitscan, sqlitebrowser, sqlmap, ssdeep, sshuttle, ssldump, sslh, sslscan, sslsniff, sslsplit, statsprocessor, stegcracker, steghide, stegosuite, stegsnow, stunnel4, sublist3r, sucrack, swaks, t50, tcpdump, tcpflow, tcpick, tcpreplay, termineter, testssl.sh, thc-ipv6, tiger, ubertooth, udptunnel, uhd-host, undbx, unhide, unhide.rb, unrar, upx-ucl, vinetto, wafw00f, websploit, weevely, wfuzz, whatweb, whois, wifite, wig, winregfs, wireshark, wixl, xclip, xmount, yara, zenmap, zlib1g-dev
+Filename: pool/main/hopos-outils-debian_1.0.0_all.deb
+Size: 2472
+MD5sum: 1fc84282046a7e02bc994355dda542cf
+SHA1: ea5737ab92cb6d41d70cf1fa6375c33514e7eef4
+SHA256: 607fd7bfaa21f47c805f8920b9a49db1ec551889fdeacf9e2553cac1e78f32a1
+SHA512: 06e9c8f116cb30dbd8732bfc892b9164967b109dbff21d10c07c250f088b3a3bd6476c5aab9d22e3fadc37399566ed66540c3df1305849d89ecc132b243e04b7
+Homepage: https://github.com/billy71-hope/hopos
+Description: Outils de sécurité et d'OSINT de Debian pour hopOS (édition légère)
+ Installe les outils de sécurité fournis par Debian que l'ISO complète contient déjà
+ (nmap, Wireshark, sqlmap, John, Hashcat, Aircrack-ng, Bettercap, Autopsy, OSINT…).
+ Les outils hors Debian (Metasploit, Burp Suite…) : sudo hopos-outils installer.
 
 Package: hopos-outils
 Architecture: all
