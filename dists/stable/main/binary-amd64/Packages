@@ -169,6 +169,27 @@ Description: Console « hopos » et sécurité du poste hopOS
  durcissement (hopos-harden), bouton panique, anonymat, rotation d'identité,
  surveillance antivirus et USB, checklists de pentest.
 
+Package: hopos-console
+Architecture: all
+Version: 2.2.6
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 328
+Depends: python3 (>= 3.11), sudo, zenity
+Recommends: nftables, usbguard, aide, clamav, firejail, macchanger, conky-all, network-manager, wireguard-tools, network-manager-openvpn
+Filename: pool/main/hopos-console_2.2.6_all.deb
+Size: 170776
+MD5sum: 385fc06f4c96dfdeb87dca85a2dc57d8
+SHA1: affee5595c6f1cc3573398689edd096b4bf8c27a
+SHA256: 35e24b952aa23713ef1ee74d1afecd325ef027bc3c6b79d4ebff7cdacf094b18
+SHA512: dcd0406c7870c89e1f809437e1675e1306e3517106daa6fa3b53a9f2fb4e2c7df685eb2228363a2077145f2335fbe7282c8c24a9bebdb4ea88864ce6bcb7709c
+Homepage: https://github.com/billy71-hope/hopos
+Description: Console « hopos » et sécurité du poste hopOS
+ Commande hopos (missions, coffres chiffrés, preuves, profils réseau, mises à jour),
+ durcissement (hopos-harden), bouton panique, anonymat, rotation d'identité,
+ surveillance antivirus et USB, checklists de pentest.
+
 Package: hopos-gnome
 Architecture: all
 Version: 1.0.0
@@ -268,6 +289,27 @@ MD5sum: 8b5ec251f6d06f5f2287ec8c25b8681a
 SHA1: b20063838f6134c77ca33b9277f2b0280095f231
 SHA256: 9ed90798230b6be4e0d166330c7fa06b8a2f9bc263f212b2e96d4603b4cca5d6
 SHA512: 768830d28c1a5cee7b6ab7a4e61cda92f468f2f76b7562a0fb8938b939ebbd7968b9db3438de6c298d29192c6ad6f813b2585b11bf4df4a78253d40888e9e43b
+Homepage: https://github.com/billy71-hope/hopos
+Description: Bureau GNOME de hopOS : connexion, démarrage et bureau aux couleurs de hopOS
+ Remplace le bureau XFCE de Kali par GNOME : écran de connexion hopOS (GDM),
+ logo hopOS au démarrage (Plymouth), fond d'écran, dock, applications favorites,
+ terminal noir et raccourcis hopOS. hopos-gnome retirer-xfce désinstalle l'ancien bureau.
+
+Package: hopos-gnome
+Architecture: all
+Version: 1.0.5
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 96
+Depends: gdm3, gnome-shell, gnome-session, gnome-terminal, nautilus, gnome-control-center, gnome-shell-extension-dashtodock, gnome-shell-extension-appindicator, dconf-cli, libglib2.0-bin, libglib2.0-dev-bin, librsvg2-bin, plymouth, gnome-screenshot, hopos-identite (>= 2.2.0)
+Recommends: fonts-ibm-plex, gnome-text-editor, gnome-calculator, gnome-system-monitor, loupe, file-roller, gnome-disk-utility, gnome-tweaks
+Filename: pool/main/hopos-gnome_1.0.5_all.deb
+Size: 30660
+MD5sum: 04d7eea14a31739c7d1327f991793a4b
+SHA1: f79abcb44cfa13a34af1bd78913344627a9f3018
+SHA256: f930c4eb5edd853dbda7daa640cc18e36b837ed13e74d3865f979483e638d6c2
+SHA512: 980442aa0f69ed09407f4b32610aa0cd13b9e609ec19b5dd6c3eb7a07185736609a983ed5338fc3573d63e0079a6916ed8e667014223742708f5161f9202d7f3
 Homepage: https://github.com/billy71-hope/hopos
 Description: Bureau GNOME de hopOS : connexion, démarrage et bureau aux couleurs de hopOS
  Remplace le bureau XFCE de Kali par GNOME : écran de connexion hopOS (GDM),
@@ -547,6 +589,27 @@ Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
  fonds d'écran, assistant de premier démarrage, raccourcis, applications web
  et rebranding automatique après chaque mise à jour.
 
+Package: hopos-identite
+Architecture: all
+Version: 2.2.7
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 430
+Depends: librsvg2-bin, python3-gi, gir1.2-gtk-3.0, python3-gi-cairo
+Recommends: plymouth, fastfetch, fonts-ibm-plex, hopos-gnome
+Filename: pool/main/hopos-identite_2.2.7_all.deb
+Size: 80656
+MD5sum: 0b0f73c94ab09a969cbf28b3823a6b87
+SHA1: c9710dfefdae8b4ff2baf82cf45b1bc7ca2ac874
+SHA256: 5247549286d7c92c3f8ec5bf960084f213b88d8fdcaf221937714682ab7a6846
+SHA512: c0fad98227ff925bf3ef415e3b2f7d9fd854bf34a50433c7c1e60ec3ce28ee5c2aa03e47232e635e3b33497c76894ea6fedf0dcb0672c4c59c1329f8551c3ed0
+Homepage: https://github.com/billy71-hope/hopos
+Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
 Package: hopos-navigateur
 Architecture: all
 Version: 1.0.0
@@ -616,6 +679,26 @@ Description: Google Chrome, navigateur de hopOS, à la place de Firefox
  installe Chrome et retire Firefox. Fournit « firefox » pour que le retrait de Firefox
  n'emporte pas les paquets de bureau de la base qui le demandent.
 
+Package: hopos-outils
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 45
+Depends: python3, curl, git, gnupg, pipx, python3-venv, ruby, ruby-dev, build-essential, pkg-config, libcurl4-openssl-dev, zlib1g-dev, liblzma-dev, libpcap0.8t64, openjdk-21-jre, gdb, desktop-file-utils
+Filename: pool/main/hopos-outils_1.0.0_all.deb
+Size: 19848
+MD5sum: ea698da5eacf0fdba40190f0afcab1cf
+SHA1: 5f8f960456bf5eadb00ce7da03700228bd4c300b
+SHA256: 627832b34f5bc1f074d124daab9b8154e80ee004db5e4682fe54b044d4e6e3ac
+SHA512: 4b5965c9ca355cbb2c932b41143e03f174c2c10edc8888fc6b65577b29bb0fb9001bb1ab9df1f873eafebeb8100f47e9ebe67aa72f9ba63cdff74155abe92495
+Homepage: https://github.com/billy71-hope/hopos
+Description: Outils de sécurité absents de Debian (Metasploit, Burp Suite, ZAP, nuclei…)
+ Quarante outils installés depuis leurs sources officielles, à des versions figées
+ et vérifiées par empreinte SHA-256 : sudo hopos-outils installer.
+ Mis à jour par hopos update ; lanceurs rangés dans les dossiers hopOS.
+
 Package: hopos-radar
 Architecture: all
 Version: 2.2.0
@@ -660,6 +743,28 @@ Description: Outils réseau hopOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, T
  audit web non destructif et analyseur de paquets (moteur Wireshark).
  Utilisation réservée aux systèmes administrés ou sous autorisation écrite.
 
+Package: hopos-radar
+Architecture: all
+Version: 2.2.2
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 331
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1, nmap, arp-scan, ieee-data, tshark, iw, network-manager, hydra, nikto, gobuster, sqlmap, onesixtyone, john, hashcat, hopos-outils
+Recommends: wireshark
+Filename: pool/main/hopos-radar_2.2.2_all.deb
+Size: 82076
+MD5sum: cfc6fa611e20b3a727a0481e34efa70e
+SHA1: d26bb31f804c2f0a3acf90e40e533d1157d37490
+SHA256: 098b393337258fbbf3fa518863d7286de6718f16271afab55a33a8ceb97e936a
+SHA512: 23fd5f3ece9a0ccce75cb270049665d8d063ad3cb70cd916cdfd12286479b4f01abd182f581a3b1e46d509ef3099d7eff84416b0d7d6811464b42980615463d5
+Homepage: https://github.com/billy71-hope/hopos
+Description: Outils réseau hopOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, Trafic
+ Cartographie et audit de vulnérabilités du réseau connecté (Radar),
+ surveillance défensive continue (Sentinelle), audit Wi-Fi passif,
+ audit web non destructif et analyseur de paquets (moteur Wireshark).
+ Utilisation réservée aux systèmes administrés ou sous autorisation écrite.
+
 Package: hopos-sans-kali
 Architecture: all
 Version: 1.0.0
@@ -682,4 +787,27 @@ Description: Tous les outils Kali, sans aucune interface Kali
  Empêche l'installation du bureau XFCE, de LightDM, des thèmes, fonds
  d'écran et réglages Kali et de Firefox, et remplace desktop-base :
  hopOS fournit son propre bureau GNOME et son identité visuelle.
+
+Package: hopos-sans-marque
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 1
+Provides: desktop-base
+Depends: hopos-identite
+Conflicts: desktop-base, hopos-sans-kali
+Replaces: desktop-base, hopos-sans-kali
+Filename: pool/main/hopos-sans-marque_1.0.0_all.deb
+Size: 1572
+MD5sum: 69576ce2fdee038d3569f8e6a7cb8583
+SHA1: 6f7be00576cbc8e717c3f2f6c2a50806db85cdfe
+SHA256: 71ce17d502a9f83d79be6df2ddbc30b20ea4c1bafdac2c004e26eadddf25e8d1
+SHA512: b7662e139dcad4331bbb644a99eea943130e6da6fad96e0a83f756a44b039602260d232fbebad4a644177fc0ff656df46b72ee663eb184e98f7feb6b00506e52
+Homepage: https://github.com/billy71-hope/hopos
+Description: Aucune marque d'une autre distribution dans hopOS
+ Remplace desktop-base (thèmes et fonds Debian) et interdit l'interface d'autres
+ distributions (bureau XFCE, LightDM, thèmes Kali, Firefox) : hopOS fournit son
+ propre bureau GNOME, son identité visuelle et Google Chrome.
 
