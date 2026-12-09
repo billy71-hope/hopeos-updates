@@ -442,6 +442,27 @@ Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
  fonds d'écran, assistant de premier démarrage, raccourcis, applications web
  et rebranding automatique après chaque mise à jour.
 
+Package: hopos-identite
+Architecture: all
+Version: 2.2.4
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 426
+Depends: librsvg2-bin, python3-gi, gir1.2-gtk-3.0, python3-gi-cairo
+Recommends: plymouth, fastfetch, fonts-ibm-plex, hopos-gnome
+Filename: pool/main/hopos-identite_2.2.4_all.deb
+Size: 79420
+MD5sum: e3c2f7ae3ce91a40b3ece3fa5f2ee6e4
+SHA1: 5df6d4962f790abe2c78f5a526bcbbe8fda6090c
+SHA256: e4b0e7f6334e506b1f4d65aae65d9fcfa9e67d203acb254bda379d16c88c90d2
+SHA512: dc7eb8064d1353789e0cc05aaf2110e5d88e7c467c973f95d41b312f4c10eed077f84e733b701c96755519038c78e8b0f5ed64eb9c0a0c52b9d232b1a4200d45
+Homepage: https://github.com/billy71-hope/hopos
+Description: Identité visuelle, accueil et dépôt de mises à jour de hopOS
+ Nom du système, thèmes (bureau, terminal, connexion, GRUB, Plymouth),
+ fonds d'écran, assistant de premier démarrage, raccourcis, applications web
+ et rebranding automatique après chaque mise à jour.
+
 Package: hopos-navigateur
 Architecture: all
 Version: 1.0.0
@@ -457,6 +478,29 @@ MD5sum: 15dc6576f7865de6868bb403cb872da8
 SHA1: d5f74f0504da4b3f7eee9949eddb96c82e529790
 SHA256: 3275446e48be67f502e7e103239d155e626ab97ee5e9dcc88d52a4ad5aa461cd
 SHA512: 1b6ae35acec07c4b8105bf7263b1c936e669f134c9d397f27becccc54c9546c634ff8a7936f9a58be0685fbfb6d8343863d3fa70ab1dbb83a71b6db9669447b1
+Homepage: https://github.com/billy71-hope/hopos
+Description: Google Chrome, navigateur de hopOS, à la place de Firefox
+ Ajoute le dépôt officiel de Google (clé vérifiée par son empreinte) et règle Chrome comme
+ navigateur par défaut, avec des règles de confidentialité hopOS (télémétrie coupée, WebRTC
+ limité, DNS de hopOS respecté, signets de sécurité). « sudo hopos-navigateur installer »
+ installe Chrome et retire Firefox. Fournit « firefox » pour que le retrait de Firefox
+ n'emporte pas les paquets de bureau de la base qui le demandent.
+
+Package: hopos-navigateur
+Architecture: all
+Version: 1.0.1
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 11
+Provides: firefox
+Depends: gnupg, apt
+Filename: pool/main/hopos-navigateur_1.0.1_all.deb
+Size: 9804
+MD5sum: e3a055845555cfc6345d9cf8cd976699
+SHA1: 4d0feb800fde7b82cb335580ec01b886adf57deb
+SHA256: 1300a5d2ba8766ac248bfdf5354aeade8342011ba0f92a31d7d624cc4371711a
+SHA512: 214f0433e99d5cdb619492ab775fd625c89ed176607a7f29a20e9dad4178e47fc3a8298e221e9a37307cbdd7cde1ed8f373a48c5fc5bef3c0de9c0d1412ae447
 Homepage: https://github.com/billy71-hope/hopos
 Description: Google Chrome, navigateur de hopOS, à la place de Firefox
  Ajoute le dépôt officiel de Google (clé vérifiée par son empreinte) et règle Chrome comme
@@ -486,4 +530,27 @@ Description: Outils réseau hopOS : Radar, Sentinelle, Radar Wi-Fi, Radar Web, T
  surveillance défensive continue (Sentinelle), audit Wi-Fi passif,
  audit web non destructif et analyseur de paquets (moteur Wireshark).
  Utilisation réservée aux systèmes administrés ou sous autorisation écrite.
+
+Package: hopos-sans-kali
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 1
+Provides: desktop-base
+Depends: hopos-identite
+Conflicts: desktop-base
+Replaces: desktop-base
+Filename: pool/main/hopos-sans-kali_1.0.0_all.deb
+Size: 1552
+MD5sum: f2b6a0807b14e99a267fa858c6b3531d
+SHA1: 3cd682b21c5e0e145427bab8dbd5a84d0d60a2ca
+SHA256: 8c33b8b26d6a7412dee85da1ed023ac28f62126ff66ae76b30b153e2589eb85e
+SHA512: 2bfa4242a867a55e64c9f2d27fdd083a7fd76bdfa9fd716d9a7a0626b3f4ec9c626ca1b32505159eb67ec458f376f56e081492a2144d872d98508176a04481d4
+Homepage: https://github.com/billy71-hope/hopos
+Description: Tous les outils Kali, sans aucune interface Kali
+ Empêche l'installation du bureau XFCE, de LightDM, des thèmes, fonds
+ d'écran et réglages Kali et de Firefox, et remplace desktop-base :
+ hopOS fournit son propre bureau GNOME et son identité visuelle.
 
