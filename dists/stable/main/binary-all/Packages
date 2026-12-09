@@ -509,6 +509,29 @@ Description: Google Chrome, navigateur de hopOS, à la place de Firefox
  installe Chrome et retire Firefox. Fournit « firefox » pour que le retrait de Firefox
  n'emporte pas les paquets de bureau de la base qui le demandent.
 
+Package: hopos-navigateur
+Architecture: all
+Version: 1.0.2
+Priority: optional
+Section: admin
+Maintainer: hopOS <billy71-hope@users.noreply.github.com>
+Installed-Size: 11
+Provides: firefox
+Depends: gnupg, apt
+Filename: pool/main/hopos-navigateur_1.0.2_all.deb
+Size: 9820
+MD5sum: 88243591ed9a2f5722158f33a7d7a1ae
+SHA1: 06f71b00fbe910815bc411e4f7a7683e04133913
+SHA256: ffea706f4313bfbd5917e07b799d491023274520ef468823957df404eed97c86
+SHA512: 65a23da7149b40c9d63f5cf0d7da7cb3cb2b5a993015211c67faebe611ac69629eb38b3f0819755ecdbf450f7c404b49ea91c21a040a242c0d3cf93f2cd71f6c
+Homepage: https://github.com/billy71-hope/hopos
+Description: Google Chrome, navigateur de hopOS, à la place de Firefox
+ Ajoute le dépôt officiel de Google (clé vérifiée par son empreinte) et règle Chrome comme
+ navigateur par défaut, avec des règles de confidentialité hopOS (télémétrie coupée, WebRTC
+ limité, DNS de hopOS respecté, signets de sécurité). « sudo hopos-navigateur installer »
+ installe Chrome et retire Firefox. Fournit « firefox » pour que le retrait de Firefox
+ n'emporte pas les paquets de bureau de la base qui le demandent.
+
 Package: hopos-radar
 Architecture: all
 Version: 2.2.0
